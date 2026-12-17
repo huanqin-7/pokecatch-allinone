@@ -1,18 +1,18 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "released_at": "2026-12-16",
   "game_version": "0.6.252",
   "notes": [
-    "同步游戏 v0.6.252 全套 Mega 宝石保底公式（野外 nd / 地下至尊晶洞 stoneDry / 副本 / 定点）",
-    "新增全屏「📖 图鉴」模块（整合 6 地区闪光加成、825 形态精灵图、进化链、出没地图与招式反查）",
-    "新增完整全站中/英文一键切换（中/EN）与 GitHub 自动检查更新"
+    "在线更新改为实时多源并发取最高版本，发版秒级生效；发布包改用纯英文文件名避免 GitHub 404",
+    "图鉴出没地名 100% 汉化与英文化（覆盖全部 237 处道路与地标），新增上一只/下一只快速翻页与重置筛选",
+    "全站联动：榜单/配队/地下/口味/刷新表中点击任意宝可梦名称可直达图鉴详情页，并精修英文模式刷新表"
   ],
   "notes_en": [
-    "Synced all v0.6.252 Mega Stone pity formulas (Wild, Supreme Geode, Raids, Golden Steps)",
-    "Added full-screen 825-form Pokédex with 6-region shiny bonus tracker, sprites, habitats & move lookup",
-    "Added full ZH/EN bilingual switch and GitHub auto-update checker"
+    "Upgraded auto-updater to concurrent live sources (instant release detection) + ASCII zip filename",
+    "Translated all 237 Pokédex habitat landmarks to ZH/EN + added Prev/Next navigation & Reset Filters",
+    "Click any Pokémon name across all tabs to jump straight into Pokédex detail + Schedule EN polish"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.0",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.0/PokeCatch全能助手-huanqin7-v3.0.0.zip",
-  "mirror_url": "https://ghfast.top/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.0/PokeCatch全能助手-huanqin7-v3.0.0.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.1",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.1/PokeCatch-AllInOne-v3.0.1.zip",
+  "mirror_url": "https://ghfast.top/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.1/PokeCatch-AllInOne-v3.0.1.zip"
 }
