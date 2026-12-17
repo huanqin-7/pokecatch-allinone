@@ -1,18 +1,16 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "released_at": "2026-12-16",
   "game_version": "0.6.252",
   "notes": [
-    "全面清理英文模式（EN）残留中文：9 大 Tab、顶部同步状态及游戏页外层抽屉（助手/加宽/收起）全部联动双语",
-    "修复更新横幅「直接下载」「更新日志」按钮因链接默认色发暗看不清的样式问题",
-    "新增内置「更新日志」弹框：不再跳转 GitHub 外链，支持查看历代版本记录，发现新版时自动置顶展示并可直接下载"
+    "彻底修复英文模式（EN）下口味页搜索框/预测胶囊、地下页主题名/晶洞名/掉落道具名/变动提示及「快算」标签的中文残留",
+    "全局 18 属性、道具、品阶、口味词条与老虎机符号统一走原生双语格式化，翻译匹配改为按词长优先避免前缀误替换"
   ],
   "notes_en": [
-    "Full English localization pass across all 9 tabs, sync status bar, and game-page drawer shell (Helper/Wide/Close)",
-    "Fixed low-contrast link colors on Update Banner buttons (Download / Mirror / Changelog)",
-    "Added built-in Changelog modal with full version history and auto-pinned remote update preview + download links"
+    "Fixed remaining Chinese labels in EN mode across Taste forecasts/placeholders, Underground active themes, geode/item loot tags, stale-save notice & Quick badge",
+    "Unified all 18 types, items, tiers, taste stats & slot symbols to native bilingual formatters with longest-match-first translation"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.2",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.2/PokeCatch-AllInOne-v3.0.2.zip",
-  "mirror_url": "https://ghfast.top/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.2/PokeCatch-AllInOne-v3.0.2.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.3",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.3/PokeCatch-AllInOne-v3.0.3.zip",
+  "mirror_url": "https://ghfast.top/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.3/PokeCatch-AllInOne-v3.0.3.zip"
 }
