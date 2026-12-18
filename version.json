@@ -1,16 +1,20 @@
 {
-  "version": "3.0.3",
-  "released_at": "2026-12-16",
-  "game_version": "0.6.252",
+  "version": "3.0.4",
+  "released_at": "2026-12-17",
+  "game_version": "0.6.26",
   "notes": [
-    "彻底修复英文模式（EN）下口味页搜索框/预测胶囊、地下页主题名/晶洞名/掉落道具名/变动提示及「快算」标签的中文残留",
-    "全局 18 属性、道具、品阶、口味词条与老虎机符号统一走原生双语格式化，翻译匹配改为按词长优先避免前缀误替换"
+    "同步游戏 v0.6.26：接入云端「下周二传说 Mega 官方预告」(dayfile.megaNext)，并更新 8 位传说 Mega 的 12 只官方推荐打手",
+    "修复 700 号段 7 只多形态（解放胡帕、南瓜精/南瓜怪人）编号与 Mega 占位误判，并修复后台同步打断配队下拉框/输入框的问题",
+    "新增手机端 Tab 栏左右滑动箭头、地下 6 主题自由屏蔽开关、路闪「推荐去哪抓」弹窗、蛋闪提前 5 颗预警及 Mega 毕业态自动排序",
+    "替换失效加速源为 gh-proxy.com，并修复 version.json 留空 mirror_url 仍显示加速按钮的问题"
   ],
   "notes_en": [
-    "Fixed remaining Chinese labels in EN mode across Taste forecasts/placeholders, Underground active themes, geode/item loot tags, stale-save notice & Quick badge",
-    "Unified all 18 types, items, tiers, taste stats & slot symbols to native bilingual formatters with longest-match-first translation"
+    "Synced to game v0.6.26: integrated official next-Tuesday Legendary Mega preview (dayfile.megaNext) & updated 12 suggested counters per boss",
+    "Fixed 700-range form ID/Mega-slot collision (Hoopa Unbound, Pumpkaboo & Gourgeist sizes) and protected dropdowns/inputs from auto-sync resets",
+    "Added mobile Tab scroll arrows, Underground 6-theme filter toggles, Wild Shiny 'Where to Hunt' modal, 5-egg early warning & smart Mega subtabs",
+    "Replaced dead mirror with gh-proxy.com and respected empty mirror_url in version.json"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.3",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.3/PokeCatch-AllInOne-v3.0.3.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.3/PokeCatch-AllInOne-v3.0.3.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.4",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.4/PokeCatch-AllInOne-v3.0.4.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.4/PokeCatch-AllInOne-v3.0.4.zip"
 }
