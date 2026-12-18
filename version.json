@@ -1,16 +1,20 @@
 {
-  "version": "3.0.5",
-  "released_at": "2026-12-17",
+  "version": "3.0.6",
+  "released_at": "2026-12-18",
   "game_version": "0.6.26",
   "notes": [
-    "紧急修复 v3.0.4 焦点保护过严导致配队页切换神兽（及其他下拉框/日期选择、搜索框按回车）后页面不刷新的问题",
-    "保留下拉框展开挑选期间防后台同步打断的保护，选定新项后立即释放焦点并秒刷页面"
+    "地下通道全面支持「出发层数」精确模拟（1 / 25 / 50 / 75 / 100 / 150 层）：自动同步游戏内各槽位所选出发层，新增出发层切换下拉框与 150→N 层及掉落倍率展示",
+    "修复配队页切换首领或难度时，旧的快算/深度寻优未彻底掐断、残留超时或后台同步导致当前页重复重算的 Bug",
+    "修复地下屏蔽主题（如幽暗/远古）在手动推演其他主题后仍被续跑队列拉回后台计算的 Bug",
+    "修复路闪「🎯 去哪抓」弹窗内点击宝可梦名跳全屏图鉴时，原弹窗未关闭遮挡图鉴，以及老存档缺少 laid 字段时蛋闪序号可能差 1 颗的问题"
   ],
   "notes_en": [
-    "Hotfix: fixed overly strict focus guard in v3.0.4 blocking UI updates after changing Boss/dropdown/date or pressing Enter in search inputs",
-    "Kept auto-sync protection while browsing dropdowns, releasing focus immediately once an option is selected"
+    "Full Underground Starting Floor simulation (F1/25/50/75/100/150): auto-syncs per-slot start floors from the game, adds Start Floor selector and loot-bonus badges",
+    "Fixed fast/deep Boss simulation cancellation race, stale timeout leaks, and unwanted auto-sync re-runs after switching boss or difficulty",
+    "Fixed hidden Underground themes still getting auto-queued after manual single-theme runs",
+    "Fixed Wild Shiny 'Where to Hunt' modal staying open over Pokédex and unified nextEggK for legacy saves without pension.laid"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.5",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.5/PokeCatch-AllInOne-v3.0.5.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.5/PokeCatch-AllInOne-v3.0.5.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.6",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.6/PokeCatch-AllInOne-v3.0.6.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.6/PokeCatch-AllInOne-v3.0.6.zip"
 }
