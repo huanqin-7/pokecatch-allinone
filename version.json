@@ -1,20 +1,16 @@
 {
-  "version": "3.2.0",
+  "version": "3.2.1",
   "released_at": "2026-12-21",
   "game_version": "0.6.292",
   "notes": [
-    "右侧悬浮按钮升级为「可拖拽精灵球悬浮圆球」：支持 PC/手机/iOS 拖动吸附左右边缘记忆位置；后台静默检测 20 怪路闪与 5 蛋/在孵蛋闪，亮金色呼吸角标且点击一键直达闪光预测",
-    "顶部主 Tab 栏新增「⚙ 排序/隐藏」自定义弹窗，支持自由排序、隐藏不常用页签，首位自动作为默认首页",
-    "地下通道升级为「单趟推荐 & 晶洞」与「📋 全天排班 (10趟)」双子页并行，支持自定义置顶/默认优先展示",
-    "全新「地下全天排班」引擎：毫秒级透视今日剩余 10 趟在各出发层（1~150F）的精确至尊/传说/石板掉落，支持自定义层数上限、偏好、跳过垫刀趟及「全 Box / 自定义出战池」；点击计算后按田忌赛马策略后台独立排班，切 Tab 或收起抽屉不中断"
+    "紧急修复「地下全天排班 (10趟)」掉落透视哈希计算错误导致全部趟次均显示 0 至尊 / 0 传说（全判垫刀）的问题",
+    "补齐石板解锁状态与已拥有阿尔宙斯石板形态判定，确保全天排班透视与单趟沙盒实测结果完全一致"
   ],
   "notes_en": [
-    "Upgraded floating button to a draggable frosted Pokéball Orb with edge-snap & saved position; background Wild/Egg Shiny alert badge with one-tap jump",
-    "Added Main Tab Organizer (⚙) to reorder/hide tabs; first visible tab opens as default home",
-    "Split Underground into parallel 'Single Run & Geodes' and 'Full-Day 10-Run Planner' subtabs with customizable default/pin",
-    "Added Full-Day Underground 10-Run Tian Ji Planner: instant exact loot forecast across start floors, floor cap & priority controls, Full Box or Custom Pool, and background-persistent sandbox verification across tabs"
+    "Hotfix: fixed Full-Day Underground Planner loot scanner hash bug that caused all runs to show 0 Supreme / 0 Legend pad runs",
+    "Aligned Arceus Plate unlock & owned form checks so full-day forecasts match single-run sandbox simulations"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.2.0",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.0/PokeCatch-AllInOne-v3.2.0.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.0/PokeCatch-AllInOne-v3.2.0.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.2.1",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.1/PokeCatch-AllInOne-v3.2.1.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.1/PokeCatch-AllInOne-v3.2.1.zip"
 }
