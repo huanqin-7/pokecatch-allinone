@@ -1,16 +1,20 @@
 {
-  "version": "3.2.1",
+  "version": "3.2.2",
   "released_at": "2026-12-21",
   "game_version": "0.6.292",
   "notes": [
-    "紧急修复「地下全天排班 (10趟)」掉落透视哈希计算错误导致全部趟次均显示 0 至尊 / 0 传说（全判垫刀）的问题",
-    "补齐石板解锁状态与已拥有阿尔宙斯石板形态判定，确保全天排班透视与单趟沙盒实测结果完全一致"
+    "「抓路闪推荐」与「图鉴 · 获取途径」全面新增对应徽章/章节地图标注（覆盖 6 地区 102 个主线章节，支持中/英双语）",
+    "精准对齐游戏 6 地区闪光全属性加成规则（排除传说/幻兽/联机任务池，真实有效分母 146/94/125/91/138/66，并将形态闪归入基础图鉴），同步修正图鉴、闪光汇总、榜单、地下与配队静态评分",
+    "图鉴准确性补全：修复形态/Mega 闪光虚标；招式表套用游戏实战威力与命中曲线；补齐 15 种漏译条件、缺失来源（丑丑鱼/樱花宝/钥圈儿/霏欧纳/阿尔宙斯/多边兽家族/幼年怪）及 15 个变体形态 + 2 只特殊皮卡丘",
+    "修复英文模式下配队首领下拉框与 Mega 芯片、刷新表、榜单、老虎机线数及地下排班出发层下拉框仍显示中文的问题"
   ],
   "notes_en": [
-    "Hotfix: fixed Full-Day Underground Planner loot scanner hash bug that caused all runs to show 0 Supreme / 0 Legend pad runs",
-    "Aligned Arceus Plate unlock & owned form checks so full-day forecasts match single-run sandbox simulations"
+    "Added Gym Badge / Story Chapter map labels to both Wild Shiny Hunting Guide and Pokédex Habitats (all 6 regions & 102 chapters, ZH/EN)",
+    "Aligned Regional Shiny Stat Bonus with game source (excludes Legendary/Mythical/Quest pools, exact denominators 146/94/125/91/138/66, counts form shinies toward base species) across Pokédex, rankings, and static estimators",
+    "Pokédex overhaul: fixed form/Mega shiny false positives; applied game combat move power overrides & accuracy curve; localized 15 missing conditions; added missing habitats/sources & 17 missing forms/specials",
+    "Fixed English-mode dropdowns showing Chinese in Boss Team selector & Mega chips, Mega Schedule filter, Ranking Type filter, Slot lines, and Underground Full-Day floor selector"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.2.1",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.1/PokeCatch-AllInOne-v3.2.1.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.1/PokeCatch-AllInOne-v3.2.1.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.2.2",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.2/PokeCatch-AllInOne-v3.2.2.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.2/PokeCatch-AllInOne-v3.2.2.zip"
 }
