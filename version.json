@@ -1,20 +1,22 @@
 {
-  "version": "3.0.6",
-  "released_at": "2026-12-18",
-  "game_version": "0.6.26",
+  "version": "3.1.0",
+  "released_at": "2026-12-21",
+  "game_version": "0.6.292",
   "notes": [
-    "地下通道全面支持「出发层数」精确模拟（1 / 25 / 50 / 75 / 100 / 150 层）：自动同步游戏内各槽位所选出发层，新增出发层切换下拉框与 150→N 层及掉落倍率展示",
-    "修复配队页切换首领或难度时，旧的快算/深度寻优未彻底掐断、残留超时或后台同步导致当前页重复重算的 Bug",
-    "修复地下屏蔽主题（如幽暗/远古）在手动推演其他主题后仍被续跑队列拉回后台计算的 Bug",
-    "修复路闪「🎯 去哪抓」弹窗内点击宝可梦名跳全屏图鉴时，原弹窗未关闭遮挡图鉴，以及老存档缺少 laid 字段时蛋闪序号可能差 1 颗的问题"
+    "同步游戏 v0.6.292：同步新版世界交易身价表 (WORLD_POP)、每小时市场热度、全图鉴新图标 (?i=2012) 及精确稀有度分层",
+    "「刷新表」升级为 3 子页（默认「今日速览」）：新增每日 6 大地区异色团体战全区播报 + 免费重抽剧透、丰缘丑丑鱼钓点与神奥甜蜜树位置预报",
+    "「刷新表 → 朋友狩猎」新增卡洛斯朋友狩猎 18 天属性轮换日历，结合图鉴自动高亮未闪目标",
+    "新增独立主 Tab「交易」（闪光预测与游戏厅之间）：提供未来 48 小时市场热度预报、今日闪光交换额度及 30 分钟必成计算器（盒子重复闪光推荐 + 任意两只身价对比）",
+    "顶部待办条新增实时市场热度胶囊（点击直达交易页）；全屏图鉴新增按稀有度（常见/少见/稀有/传说/传说Mega）筛选"
   ],
   "notes_en": [
-    "Full Underground Starting Floor simulation (F1/25/50/75/100/150): auto-syncs per-slot start floors from the game, adds Start Floor selector and loot-bonus badges",
-    "Fixed fast/deep Boss simulation cancellation race, stale timeout leaks, and unwanted auto-sync re-runs after switching boss or difficulty",
-    "Fixed hidden Underground themes still getting auto-queued after manual single-theme runs",
-    "Fixed Wild Shiny 'Where to Hunt' modal staying open over Pokédex and unified nextEggK for legacy saves without pension.laid"
+    "Synced to game v0.6.292: updated WorldTrade popularity table (WORLD_POP), hourly market moods, new Pokédex icons (?i=2012), and exact rarity tiers",
+    "Upgraded Schedule tab into 3 subtabs (default: Today Overview): 6-region Daily Shiny Raid bulletin + free reroll spoiler, Hoenn Feebas route, and Sinnoh Honey Tree forecast",
+    "Added Kalos Friend Safari 18-day rotation calendar with missing shiny highlights",
+    "Added dedicated Trade main tab (between Shiny and Casino): 48h Market Mood forecast, daily shiny quota, and 30-min Guaranteed calculator (Box Duplicates + Compare Any Two)",
+    "Added live Market Mood pill to top daily bar and Rarity filter + badges to the full-screen Pokédex"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.0.6",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.6/PokeCatch-AllInOne-v3.0.6.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.0.6/PokeCatch-AllInOne-v3.0.6.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.1.0",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.1.0/PokeCatch-AllInOne-v3.1.0.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.1.0/PokeCatch-AllInOne-v3.1.0.zip"
 }
