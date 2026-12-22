@@ -1,20 +1,24 @@
 {
-  "version": "3.2.2",
+  "version": "3.3.0",
   "released_at": "2026-12-21",
   "game_version": "0.6.292",
   "notes": [
-    "「抓路闪推荐」与「图鉴 · 获取途径」全面新增对应徽章/章节地图标注（覆盖 6 地区 102 个主线章节，支持中/英双语）",
-    "精准对齐游戏 6 地区闪光全属性加成规则（排除传说/幻兽/联机任务池，真实有效分母 146/94/125/91/138/66，并将形态闪归入基础图鉴），同步修正图鉴、闪光汇总、榜单、地下与配队静态评分",
-    "图鉴准确性补全：修复形态/Mega 闪光虚标；招式表套用游戏实战威力与命中曲线；补齐 15 种漏译条件、缺失来源（丑丑鱼/樱花宝/钥圈儿/霏欧纳/阿尔宙斯/多边兽家族/幼年怪）及 15 个变体形态 + 2 只特殊皮卡丘",
-    "修复英文模式下配队首领下拉框与 Mega 芯片、刷新表、榜单、老虎机线数及地下排班出发层下拉框仍显示中文的问题"
+    "偏好配置跨版本持久化：把隐藏空白时段、Mega 只看未集齐、全天排班自选 Box、主 Tab 排序、榜单/配队勾选及语言偏好同步锚定到游戏域名本地存储，以后换文件夹重装或升级不再丢失任何配置",
+    "悬浮球重构为「上下独立分区」：上半精灵球永远只开关并停留原页，不再劫持跳转；下半独立行挂出路闪 / 蛋闪 / 可孵蛋 / 地下排班完成胶囊，点哪行直达哪页",
+    "地下全天排班与掉落透视大修：同步 pc-wb-snap 与原版地区/化石掉落池对齐权重；升级阶梯降配「田忌赛马」省出 5 阶顶配给深层；修复 150→149F 首层团灭显示；进行中槽位高亮标注至尊晶洞掉落层数",
+    "「口味」升级为「养成」（口味培养 + 宝石升阶规划）：支持自由指定升阶目标（直冲 5/4/3/2 阶或 +1 阶），按成品战力推荐可直接冲阶或临门一脚的主力，并提供目标缺口计算与地下商店命中高亮",
+    "「配队」新增糖果工厂 (6人) 与宝可方块首领 (10人) 沙盒配队（对比游戏内置一键推荐），以及周六世界 Boss 阿尔宙斯最高伤 6 人队瞬算",
+    "「蛋闪预测」新增刺刺耳皮丘 (#17201) 与闪光刺刺耳皮丘卡位预测、孵化器雌/雄形态透视与可孵提醒；「刷新表」新增游走神兽雷达；「欧非」升级为「档案」（新增 48 项成就与外观进度）"
   ],
   "notes_en": [
-    "Added Gym Badge / Story Chapter map labels to both Wild Shiny Hunting Guide and Pokédex Habitats (all 6 regions & 102 chapters, ZH/EN)",
-    "Aligned Regional Shiny Stat Bonus with game source (excludes Legendary/Mythical/Quest pools, exact denominators 146/94/125/91/138/66, counts form shinies toward base species) across Pokédex, rankings, and static estimators",
-    "Pokédex overhaul: fixed form/Mega shiny false positives; applied game combat move power overrides & accuracy curve; localized 15 missing conditions; added missing habitats/sources & 17 missing forms/specials",
-    "Fixed English-mode dropdowns showing Chinese in Boss Team selector & Mega chips, Mega Schedule filter, Ranking Type filter, Slot lines, and Underground Full-Day floor selector"
+    "Upgrade-proof preference persistence: mirrors all filters, custom Underground Box pool, tab order & language onto game domain localStorage so upgrading or switching folders never resets settings",
+    "Split Floating Orb into Upper Pokéball (stays on current tab) + Lower independent vertical alert pills (Wild Shiny / Egg Shiny / Hatch Ready / UG Ready)",
+    "Underground Planner & Loot overhaul: synced pc-wb-snap & exact Ra() unlock pool filtering; true tiered minimal-sufficient squad allocation; fixed 150→149F instant-wipe display; highlighted Supreme Geode floors in live slot preview",
+    "Upgraded Taste tab to Growth (Taste Blocks + Gem Rank-Up): pick target rank (Jump to R5/R4/R3/R2 or +1 Rank) for power-sorted recommendations & shortfall calculator with Underground Shop alerts",
+    "Added Candy Factory (6-mon), Pokéblock Boss (10-mon) sandbox optimizers vs Game Auto-Team, and Saturday World Boss (Arceus) max-damage calculator",
+    "Added Spiky-Eared Pichu (#17201) & Shiny Spiky-Eared Pichu egg predictions, active egg gender preview & hatch alerts; Roaming Legendary Radar in Schedule; Profile tab with 48 Achievements & Cosmetics"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.2.2",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.2/PokeCatch-AllInOne-v3.2.2.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.2.2/PokeCatch-AllInOne-v3.2.2.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.3.0",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.3.0/PokeCatch-AllInOne-v3.3.0.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.3.0/PokeCatch-AllInOne-v3.3.0.zip"
 }
