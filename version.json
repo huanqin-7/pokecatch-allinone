@@ -1,24 +1,22 @@
 {
-  "version": "3.3.0",
-  "released_at": "2026-12-21",
-  "game_version": "0.6.292",
+  "version": "3.3.1",
+  "released_at": "2026-12-23",
+  "game_version": "0.6.311",
   "notes": [
-    "偏好配置跨版本持久化：把隐藏空白时段、Mega 只看未集齐、全天排班自选 Box、主 Tab 排序、榜单/配队勾选及语言偏好同步锚定到游戏域名本地存储，以后换文件夹重装或升级不再丢失任何配置",
-    "悬浮球重构为「上下独立分区」：上半精灵球永远只开关并停留原页，不再劫持跳转；下半独立行挂出路闪 / 蛋闪 / 可孵蛋 / 地下排班完成胶囊，点哪行直达哪页",
-    "地下全天排班与掉落透视大修：同步 pc-wb-snap 与原版地区/化石掉落池对齐权重；升级阶梯降配「田忌赛马」省出 5 阶顶配给深层；修复 150→149F 首层团灭显示；进行中槽位高亮标注至尊晶洞掉落层数",
-    "「口味」升级为「养成」（口味培养 + 宝石升阶规划）：支持自由指定升阶目标（直冲 5/4/3/2 阶或 +1 阶），按成品战力推荐可直接冲阶或临门一脚的主力，并提供目标缺口计算与地下商店命中高亮",
-    "「配队」新增糖果工厂 (6人) 与宝可方块首领 (10人) 沙盒配队（对比游戏内置一键推荐），以及周六世界 Boss 阿尔宙斯最高伤 6 人队瞬算",
-    "「蛋闪预测」新增刺刺耳皮丘 (#17201) 与闪光刺刺耳皮丘卡位预测、孵化器雌/雄形态透视与可孵提醒；「刷新表」新增游走神兽雷达；「欧非」升级为「档案」（新增 48 项成就与外观进度）"
+    "新增「好友借宠」完整支持（适配游戏 v0.6.311）：纯本地零请求 DOM 顺手采集，打开游戏内任意编队页的「好友借出」标签看 1 秒即自动缓存；地下全天排班、地下单趟推荐与 Boss 配队均支持三档借宠策略（关闭 / 不足时再借 / 优先借宠），优先借宠自动省自家主力并吃 +3%~15% 掉落加成与友情点",
+    "新增「好友借宠教程与已采集明细」弹窗（点工具栏 ❓ 或 可用X/Y 按钮），支持按好友分组预览已借宝可梦、好感等级、掉落加成、今日可用状态及一键重扫/清空缓存；借宠标签新增亮蓝高亮与「🤝借·好友名 +X%」前置徽标",
+    "悬浮球预警升级：路闪支持自定义提前预警阈值（默认 50 怪，可调 1~200），≤5 怪升级红金急报提醒；蛋闪改为柔和提示色避免误导，支持单次点「知道了」静音当前闪蛋及总开关控制",
+    "彻底修复地下全天排班掉落透视与实测不一致（原生掉落引擎零漂移 + 纳入 under.next 已知主题），升级「田忌赛马 · 阶梯降档省主力」算法；单趟推荐新增「🎯 智能推荐最优出发层」、精确掉落层数标注、跨页持久缓存与「↻ 一键重算」，置顶可收起「地下探险透视」",
+    "修复关闭游戏标签页后点击排班/配队报错的问题，SOLO 模式下自动隐藏云端随机盐（under_seed）提示，并修复悬浮球拖拽误触与点击不弹出问题"
   ],
   "notes_en": [
-    "Upgrade-proof preference persistence: mirrors all filters, custom Underground Box pool, tab order & language onto game domain localStorage so upgrading or switching folders never resets settings",
-    "Split Floating Orb into Upper Pokéball (stays on current tab) + Lower independent vertical alert pills (Wild Shiny / Egg Shiny / Hatch Ready / UG Ready)",
-    "Underground Planner & Loot overhaul: synced pc-wb-snap & exact Ra() unlock pool filtering; true tiered minimal-sufficient squad allocation; fixed 150→149F instant-wipe display; highlighted Supreme Geode floors in live slot preview",
-    "Upgraded Taste tab to Growth (Taste Blocks + Gem Rank-Up): pick target rank (Jump to R5/R4/R3/R2 or +1 Rank) for power-sorted recommendations & shortfall calculator with Underground Shop alerts",
-    "Added Candy Factory (6-mon), Pokéblock Boss (10-mon) sandbox optimizers vs Game Auto-Team, and Saturday World Boss (Arceus) max-damage calculator",
-    "Added Spiky-Eared Pichu (#17201) & Shiny Spiky-Eared Pichu egg predictions, active egg gender preview & hatch alerts; Roaming Legendary Radar in Schedule; Profile tab with 48 Achievements & Cosmetics"
+    "Added full Friend Lend support (adapted for game v0.6.311): zero-request local DOM capture when viewing any in-game Friend Lends tab for 1 second; supports 3 borrow modes (Off / Fallback / Prefer) across Underground Full-Day Planner, Single Run, and Boss Team Builder to save own aces and earn +3%~15% loot bonus",
+    "Added Friend Lend Guide & Cache Inspector modal (click ❓ or Ready X/Y) showing grouped friends, friendship level, loot bonus, availability, and Rescan/Clear actions, plus highlighted cyan 'Lend' badges on recommended teams",
+    "Upgraded Floating Orb alerts: customizable Wild Shiny threshold (default 50, range 1~200) with urgent red-gold alert at <=5 encounters; softer Egg Shiny styling with one-click 'Got it' mute and master toggle",
+    "Fixed Underground Full-Day Loot Forecast mismatch (native loot engine, zero drift + under.next support) and upgraded Step-Down Ace Conservation; added Smart Optimal Start-Floor, exact drop floor labels, persistent caching, and collapsible top Active Runs preview",
+    "Fixed sandbox crash after closing the game tab, auto-hidden cloud under_seed warning in SOLO mode, and fixed floating orb click pointer-capture issue"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.3.0",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.3.0/PokeCatch-AllInOne-v3.3.0.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.3.0/PokeCatch-AllInOne-v3.3.0.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.3.1",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.3.1/PokeCatch-AllInOne-v3.3.1.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.3.1/PokeCatch-AllInOne-v3.3.1.zip"
 }
