@@ -1,24 +1,22 @@
 {
-  "version": "3.4.0",
-  "released_at": "2026-12-23",
+  "version": "3.4.1",
+  "released_at": "2026-12-24",
   "game_version": "0.6.312",
   "notes": [
-    "新增「配队 → 🗼 对战塔」专页（顶部今日待办同步本周层数与待开塔蛋）：支持本周主题与开拓头脑速览、塔蛋进度与未闪家族池透视，以及本地沙盒爬塔预演与翻车层诊断",
-    "新增按需「📈 满级潜力」测算（神兽精英、传说 Mega、对战塔、地下单趟）：一键按 Lv.100 + 最终进化形态重算上限，多分支进化按场景自动择优，并对战塔直接列出实际出战的养成受益怪",
-    "路闪「去哪抓」与悬浮球提醒升级：按「常见 / 少见 / 稀有」给名称着色并新增「未闪+缺分支」筛选；悬浮球路闪预警新增满图鉴/星桃果与金蔓莓捕获门槛提示；右上角黄点改为仅在未毕业 Mega 刷新时提醒",
-    "地下全天排班升级：联动预测闪光化石产出趟次/楼层并新增单趟与完工耗时；修复好友借宠在地下沙盒误报首层团灭的问题，优化未勾选跳过垫刀时的剩余主力排班",
-    "界面与交互优化：桌面端抽屉支持拖拽左边缘调宽（双击重置）；⚙ 齿轮设置新增 5 套深/浅护眼主题与自定义背景色并修复浅色模式输入框显示；养成口味「已毕业」支持一键折叠收起",
-    "数据与译名全量校准（适配游戏 v0.6.312）：剔除 93 条纯训练家房间无效野遇数据，对齐 18 处章节/徽章名与 49 处官方简体中文地名"
+    "修复地下全天排班使用好友借宠时偶发误报「首层团灭」的问题：借宠实体随任务直传沙盒并彻底隔离状态，且始终保底纯自家顶配队参与对比，杜绝异常模拟覆盖正常阵容",
+    "优化地下全天排班至尊冲层与好友 Mega 推荐：为好友列表里的克制 Mega 预留专属候选席位，防止被高好感低战力怪挤出；提升至尊趟省主力时的楼层安全冗余与破线搜索范围",
+    "地下全天排班新增「发车顺序必读」警示条与逐趟顺位防跳号标识（自动标出「① 下一步先发」与「⏸ 留着别先发 · 等前 X 趟」），避免跳过前序垫刀/归队后槽位直接抢发导致至尊落空",
+    "游戏厅 → 老虎机新增「隐藏 ×1 倍率」开关（自动记住偏好）：开启后智能推荐、对比总表、明细切换与顶部角标提醒均跳过 ×1 倍率",
+    "修复「养成 → 口味培养」在借用好友宝可梦下地下挖矿时会把好友精灵显示进个人列表的问题"
   ],
   "notes_en": [
-    "Added 'Team → 🗼 Battle Tower' subtab (with daily bar weekly floor & egg pill): weekly Brain/theme schedule, Tower Egg & unowned family pool preview, plus native sandbox climb simulation with wipe-floor diagnostics",
-    "Added on-demand '📈 Lv.100 Potential' simulation across Legend Elite, Legend Mega, Battle Tower, and Underground Single Run: projects unmaxed mons to Lv.100 + best final evolutions (multi-branch auto-picked per matchup) and lists upgraded fighters deployed in Battle Tower",
-    "Upgraded Wild Shiny 'Where to Hunt' & Floating Orb alerts: rarity-colored Pokémon names, '+Branches' filter for branched shiny families, actionable Full-Dex/Starf & Gold Razz catch hints on the orb, and yellow dot limited to unfinished Mega raids",
-    "Upgraded Underground Full-Day Planner: linked Shiny Fossil forecast with per-run duration & completion ETA; fixed friend-lent mons false instant-wipe in sandbox and improved strong-team filling when pad-skip is unchecked",
-    "UI & Ergonomics polish: resizable desktop drawer (double-click to reset), 5 light/dark presets + custom background color in ⚙ Gear settings with fixed light-mode inputs, and collapsible Graduated section in Taste Blocks",
-    "Full data & zh-Hans localization calibration (game v0.6.312): removed 93 wild:0 trainer-only rooms and aligned 18 chapter/badge names plus 49 location names with official game text"
+    "Fixed false 'Instant Wipe' reports when using Friend-Lent Pokémon in Underground Full-Day Planner: lent entities are passed directly into sandbox/worker tasks with full state isolation, with a guaranteed own-box baseline team",
+    "Improved Underground Supreme-run & Friend Mega selection: reserved dedicated slots for top theme-matchup lent Megas, expanded breakthrough push range, and increased safety margins on Supreme runs",
+    "Added a dispatch-order notice banner and per-row step/hold badges ('① Send Next' / '⏸ Hold · After #1~#X') in Underground Full-Day Planner so players never launch idle bays out of n-sequence and miss Supreme geodes",
+    "Added persistent 'Hide ×1' toggle in Casino → Slots to exclude ×1 from recommendations, table, multiplier pills, and top tab alert badge",
+    "Fixed Friend-Lent Pokémon currently in Underground bays appearing in Taste Blocks / personal roster lists"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.4.0",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.0/PokeCatch-AllInOne-v3.4.0.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.0/PokeCatch-AllInOne-v3.4.0.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.4.1",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.1/PokeCatch-AllInOne-v3.4.1.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.1/PokeCatch-AllInOne-v3.4.1.zip"
 }
