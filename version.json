@@ -1,22 +1,52 @@
 {
-  "version": "3.4.1",
+  "version": "3.5.0",
   "released_at": "2026-12-24",
   "game_version": "0.6.312",
+  "sha256": "88f08208e58d653e33caabe4a813b17baf1a4d866e605bd314a21fc16319db68",
   "notes": [
-    "修复地下全天排班使用好友借宠时偶发误报「首层团灭」的问题：借宠实体随任务直传沙盒并彻底隔离状态，且始终保底纯自家顶配队参与对比，杜绝异常模拟覆盖正常阵容",
-    "优化地下全天排班至尊冲层与好友 Mega 推荐：为好友列表里的克制 Mega 预留专属候选席位，防止被高好感低战力怪挤出；提升至尊趟省主力时的楼层安全冗余与破线搜索范围",
-    "地下全天排班新增「发车顺序必读」警示条与逐趟顺位防跳号标识（自动标出「① 下一步先发」与「⏸ 留着别先发 · 等前 X 趟」），避免跳过前序垫刀/归队后槽位直接抢发导致至尊落空",
-    "游戏厅 → 老虎机新增「隐藏 ×1 倍率」开关（自动记住偏好）：开启后智能推荐、对比总表、明细切换与顶部角标提醒均跳过 ×1 倍率",
-    "修复「养成 → 口味培养」在借用好友宝可梦下地下挖矿时会把好友精灵显示进个人列表的问题"
+    "新增「桌面端一键覆盖更新 & 版本回退」（支持 Chrome / Edge）：首次绑定插件目录后自动记住，自动多线路测速下载、SHA-256 校验、前端解压覆写（manifest.json 最后写入防坏包）并自动重载插件与刷新游戏页；油猴/手机端同步提供多线路直下与 .user.js 直达更新",
+    "地下通道 2.0 引擎升级：新增「联机期望 / SOLO 本地」自适应双模式（联机自动切多种子蒙特卡洛期望，展示均层 Mean、保守下限 P20 与晶洞期望）、最差守卫短板惩罚、高出发层稳推 5 层校验、计算核心占用比例（25%~100%）、跳过远古/幽暗与临时排除黑名单",
+    "新增「⚔️ 自选配队实战 PK」（地下 3 人队 & 首领 6 人队同种子公平对比）；「🗼 对战塔」新增「⛏️ 计入挖矿中宝可梦」选项，可把正在地下挖矿的主力一并纳入爬塔层数预测",
+    "养成双计算器升级：「💎 宝石升阶规划」新增批量多选精灵核算总宝石缺口与碎片成本；新增第 3 子页签「🍬 经验糖果最优喂法」，精确对齐游戏经验曲线并对比「优先耗库存」与「性价比最省钱」方案",
+    "交易 Tab「我想换取的目标闪光」多维检索升级：取消 300 条下拉截断，新增地区 / 稀有度 / 属性 / 仅看未闪 / 仅看初阶 / 仅看 30 分钟必成 / 身价排序与实时筛选，并同步增强「对比任意两只」搜索",
+    "新增按需「🔦 游戏内高亮找宠」与 2 项默认关闭的「🧩 页面增强」（好友亲友标记 & 只看亲友、电脑页快捷筛选条），双层缓存跨版本永不丢失；抽屉顶栏同步跟随主题色，⚙ 设置分 Tab 展示并支持主菜单与子页签自定义排序及配置码导入/导出"
   ],
   "notes_en": [
-    "Fixed false 'Instant Wipe' reports when using Friend-Lent Pokémon in Underground Full-Day Planner: lent entities are passed directly into sandbox/worker tasks with full state isolation, with a guaranteed own-box baseline team",
-    "Improved Underground Supreme-run & Friend Mega selection: reserved dedicated slots for top theme-matchup lent Megas, expanded breakthrough push range, and increased safety margins on Supreme runs",
-    "Added a dispatch-order notice banner and per-row step/hold badges ('① Send Next' / '⏸ Hold · After #1~#X') in Underground Full-Day Planner so players never launch idle bays out of n-sequence and miss Supreme geodes",
-    "Added persistent 'Hide ×1' toggle in Casino → Slots to exclude ×1 from recommendations, table, multiplier pills, and top tab alert badge",
-    "Fixed Friend-Lent Pokémon currently in Underground bays appearing in Taste Blocks / personal roster lists"
+    "Added Desktop One-Click Update & Rollback (Chrome / Edge) with File System Access API, multi-mirror SHA-256 verification, in-browser ZIP extraction, auto-reload & game tab refresh; mobile/userscript direct links included",
+    "Underground 2.0 Engine: Online Monte-Carlo Mean/P20 expectation mode vs SOLO exact mode, worst-guard weakness penalty, >=5 floor high-start safety check, CPU core share (25%-100%), skip Ancient/Dark, and temporary exclude blacklist",
+    "Added Paired-Seed Custom Team PK (Underground 3-mon & Boss 6-mon) and 'Include Mining Mons' option for Battle Tower climb forecast",
+    "Growth Calculators: Batch Multi-Mon Gem Shortfall Planner + new Optimal Exp Candy Planner subtab (stock-first vs cost-optimal)",
+    "Upgraded Trade Shiny Target Finder: removed 300-item cap, added Region / Rarity / Type / Unowned / First-Stage / 30-Min Guaranteed filters, price sorting, live search, and Compare-Two search",
+    "Added on-demand In-Game Team Highlighter ('🔦 Highlight' in picker modal) + 3 opt-in default-OFF Page Enhancements with dual-layer version-proof persistence, config import/export, and synced drawer header theme"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.4.1",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.1/PokeCatch-AllInOne-v3.4.1.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.1/PokeCatch-AllInOne-v3.4.1.zip"
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.5.0",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.zip",
+  "userscript_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.user.js",
+  "userscript_mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.user.js",
+  "history": [
+    {
+      "version": "3.4.1",
+      "released_at": "2026-12-24",
+      "sha256": "8fb05550e4f45726b10c12195c2c7317713998c2d7e3e924610bf2ab8f6f25c4",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.1/PokeCatch-AllInOne-v3.4.1.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.4.1",
+      "notes": [
+        "修复地下全天排班借宠首层团灭与好友 Mega 推荐问题",
+        "地下全天排班新增发车顺序必读警示与防跳号标识",
+        "老虎机新增隐藏 ×1 倍率开关；口味培养排除地下借宠"
+      ]
+    },
+    {
+      "version": "3.4.0",
+      "released_at": "2026-12-23",
+      "sha256": "7827618a0cf97026a99226fb7ba4966c3172d9a90dd2e8abbd5fb400b683d6f7",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.0/PokeCatch-AllInOne-v3.4.0.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.4.0",
+      "notes": [
+        "新增配队 → 对战塔专页与满级潜力测算",
+        "去哪抓稀有度着色、缺分支闪光筛选与自定义护眼主题"
+      ]
+    }
+  ]
 }
