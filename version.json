@@ -1,22 +1,34 @@
 {
-  "version": "3.5.1",
-  "released_at": "2026-12-24",
+  "version": "3.5.2",
+  "released_at": "2026-12-25",
   "game_version": "0.6.32",
-  "sha256": "ad894f8a4e7cb8a0a1e7b79c3e4d7eb0ea1c04947f03110df0659d6950eaf009",
+  "sha256": "a608f394c30fedbce55f882187bb7152ac7dfd09e79f8af1496b96a5ca0032c0",
   "notes": [
-    "配队 Tab 新增「🏆 联盟精英 (6)」子页签：支持关都 ~ 卡洛斯全部 6 地区宝可梦联盟精英 I~V 级多核沙盒配队与全通胜率测算，自动读取各地区通关进度、展示全联盟克制热力与每位训练家的卡关翻车率拆解，支持深度瓶颈换人寻优、6 人招式禁技优化、满级潜力预演、好友借宠、自选 6 人队同种子 PK 与游戏内高亮；合众 N 支持自动/白天(莱希拉姆)/夜晚(捷克罗姆)切换",
-    "配队 Tab 全 7 个子页新增「📸 一键分享我的阵容」主题战报图（含玩家昵称、目标弱点、宝可梦属性/口味/单卡与6地区异色加成、队伍概况、借宠来源与完整禁技）；档案 Tab「欧非鉴定」拆分普通神兽与闪光/传说Mega神兽（含进行中坐牢次数），并新增「📸 分享欧非战报」「🏆 分享全神兽次数墙」「⚡ 分享每日团体战战绩」3 项一键战报图",
-    "全插件界面与分享图统一标识 Poke'Catch 全能助手 (AllInOne)；糖果工厂「游戏内置一键推荐对照」源码级对齐 CandyRun.foes()（BST 前 10）；同步游戏 v0.6.32 数据、修复高亮形态定位与抽屉顶栏按钮字体；归档 v3.5.0 支持一键回退"
+    "榜单 Tab 新增第 3 子页签「⚔️ 属性打手榜（按招式属性）」：按 18 个属性下威力最高的可学招式核算输出（含跨系补盲），支持「纯输出 / 偏输出(0.7) / 实战攻防(1:1)」三档身板权重切换、Top 5 / Top 10 切换、自动展开背包石板可切阿尔宙斯形态、系内第 #X 名标注、18 属性火力覆盖雷达与「📸 分享我的 18 系最强打手墙」；养成榜/战力榜检索同步展示系内名次",
+    "全插件搜索框接入「进化家族搜索」（搜小火龙可一并命中火恐龙、喷火龙与 Mega X/Y），覆盖全屏图鉴、三大榜单、口味培养、宝石升阶、经验糖果、交易、自选 PK 与地下排班",
+    "档案 Tab 新增第 1 子页签「📊 真实手气 & 家底」（8 张独立家底卡 + 账号家底名片 + 真实捕获次数战绩）；地下通道单趟与全天排班新增「📸 一键分享战报图」；修复后台同步遗漏精英联盟进度/自动换人、普通闪光 Mega 混入传说 Mega 榜与设置弹窗「页面增强」角标显示为 4 的问题；优化对战塔满级潜力防撞 ID 吞人头"
   ],
   "notes_en": [
-    "Added Team -> League Elite (6 regions × Elite I–V) multi-core sandbox recommender & win-rate simulator with per-trainer bottleneck diagnosis, deep swap & ban optimization, Lv.100 potential mode, Friend Lend, paired-seed Custom PK, in-game highlight, and Unova N Day/Night toggle",
-    "Added theme-synced 'Share Team Card' across all 7 Team subtabs (with shiny bonus, taste, weaknesses, types, team overview & borrow info), plus 3 new Profile share posters (Luck Report, Full Legendary Tries Wall split into Normal vs Shiny/Mega, and Daily Shiny Raids)",
-    "Unified 'Poke'Catch 全能助手 (AllInOne)' branding across UI and share posters, aligned Candy Factory 1:1 with CandyRun.foes(), synced game v0.6.32 data, fixed highlight locator & drawer header button size, and archived v3.5.0 for rollback"
+    "Added Rankings -> Move-Type DPS Board (⚔️) with 3-way Pure/Balanced(0.7)/Combat(1:1) toggle, Top 5/10, backpack Arceus Plate expansion, per-type rank badges, 18-Type Firepower Radar & Share Wall poster; added per-type rank badges to Growth & Power boards",
+    "Unified Evolution-Family Search across Pokédex, Rankings, Taste, Gems, Exp Candy, Trade, Custom PK & Underground",
+    "Added Profile -> Real Luck & Assets (8 standalone cards + Mastery Card poster) & Underground Share Posters; fixed background sync missing eliteLeague/autoSwitch, ordinary Megas in Legend Mega board, Settings Enhance badge count, and Battle Tower Lv.100 Potential ID-collision dedup"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.5.1",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.1/PokeCatch-AllInOne-v3.5.1.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.1/PokeCatch-AllInOne-v3.5.1.zip",
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.5.2",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.2/PokeCatch-AllInOne-v3.5.2.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.2/PokeCatch-AllInOne-v3.5.2.zip",
   "history": [
+    {
+      "version": "3.5.1",
+      "released_at": "2026-12-24",
+      "sha256": "ad894f8a4e7cb8a0a1e7b79c3e4d7eb0ea1c04947f03110df0659d6950eaf009",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.1/PokeCatch-AllInOne-v3.5.1.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.5.1",
+      "notes": [
+        "新增 6 地区宝可梦联盟精英 (I~V) 多核沙盒配队与胜率推演",
+        "配队全 7 子页与档案欧非战报/神兽次数墙/团体战一键分享战报图",
+        "对战塔自动换人开关、糖果工厂源码对齐与更新页 ZIP 优先重构"
+      ]
+    },
     {
       "version": "3.5.0",
       "released_at": "2026-12-24",
