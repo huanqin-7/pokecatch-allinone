@@ -1,30 +1,34 @@
 {
-  "version": "3.5.0",
+  "version": "3.5.1",
   "released_at": "2026-12-24",
-  "game_version": "0.6.312",
-  "sha256": "e16adb749c8c5e8aa166fe06b7281f746e3d531ed2c20af228e4e7668ba936eb",
+  "game_version": "0.6.32",
+  "sha256": "ad894f8a4e7cb8a0a1e7b79c3e4d7eb0ea1c04947f03110df0659d6950eaf009",
   "notes": [
-    "新增「桌面端一键覆盖更新 & 版本回退」（支持 Chrome / Edge）：首次绑定插件目录后自动记住，自动多线路测速下载、SHA-256 校验、前端解压覆写（manifest.json 最后写入防坏包）并自动重载插件与刷新游戏页；油猴/手机端同步提供多线路直下与 .user.js 直达更新",
-    "地下通道 2.0 引擎升级：新增「联机期望 / SOLO 本地」自适应双模式（联机自动切多种子蒙特卡洛期望，展示均层 Mean、保守下限 P20 与晶洞期望）、最差守卫短板惩罚、高出发层稳推 5 层校验、计算核心占用比例（25%~100%）、跳过远古/幽暗与临时排除黑名单",
-    "新增「⚔️ 自选配队实战 PK」（地下 3 人队 & 首领 6 人队同种子公平对比）；「🗼 对战塔」新增「⛏️ 计入挖矿中宝可梦」选项，可把正在地下挖矿的主力一并纳入爬塔层数预测",
-    "养成双计算器升级：「💎 宝石升阶规划」新增批量多选精灵核算总宝石缺口与碎片成本；新增第 3 子页签「🍬 经验糖果最优喂法」，精确对齐游戏经验曲线并对比「优先耗库存」与「性价比最省钱」方案",
-    "交易 Tab「我想换取的目标闪光」多维检索升级：取消 300 条下拉截断，新增地区 / 稀有度 / 属性 / 仅看未闪 / 仅看初阶 / 仅看 30 分钟必成 / 身价排序与实时筛选，并同步增强「对比任意两只」搜索",
-    "新增按需「🔦 游戏内高亮找宠」与 2 项默认关闭的「🧩 页面增强」（好友亲友标记 & 只看亲友、电脑页快捷筛选条），双层缓存跨版本永不丢失；抽屉顶栏同步跟随主题色，⚙ 设置分 Tab 展示并支持主菜单与子页签自定义排序及配置码导入/导出"
+    "配队 Tab 新增「🏆 联盟精英 (6)」子页签：支持关都 ~ 卡洛斯全部 6 地区宝可梦联盟精英 I~V 级多核沙盒配队与全通胜率测算，自动读取各地区通关进度、展示全联盟克制热力与每位训练家的卡关翻车率拆解，支持深度瓶颈换人寻优、6 人招式禁技优化、满级潜力预演、好友借宠、自选 6 人队同种子 PK 与游戏内高亮；合众 N 支持自动/白天(莱希拉姆)/夜晚(捷克罗姆)切换",
+    "配队 Tab 全 7 个子页新增「📸 一键分享我的阵容」主题战报图（含玩家昵称、目标弱点、宝可梦属性/口味/单卡与6地区异色加成、队伍概况、借宠来源与完整禁技）；档案 Tab「欧非鉴定」拆分普通神兽与闪光/传说Mega神兽（含进行中坐牢次数），并新增「📸 分享欧非战报」「🏆 分享全神兽次数墙」「⚡ 分享每日团体战战绩」3 项一键战报图",
+    "全插件界面与分享图统一标识 Poke'Catch 全能助手 (AllInOne)；糖果工厂「游戏内置一键推荐对照」源码级对齐 CandyRun.foes()（BST 前 10）；同步游戏 v0.6.32 数据、修复高亮形态定位与抽屉顶栏按钮字体；归档 v3.5.0 支持一键回退"
   ],
   "notes_en": [
-    "Added Desktop One-Click Update & Rollback (Chrome / Edge) with File System Access API, multi-mirror SHA-256 verification, in-browser ZIP extraction, auto-reload & game tab refresh; mobile/userscript direct links included",
-    "Underground 2.0 Engine: Online Monte-Carlo Mean/P20 expectation mode vs SOLO exact mode, worst-guard weakness penalty, >=5 floor high-start safety check, CPU core share (25%-100%), skip Ancient/Dark, and temporary exclude blacklist",
-    "Added Paired-Seed Custom Team PK (Underground 3-mon & Boss 6-mon) and 'Include Mining Mons' option for Battle Tower climb forecast",
-    "Growth Calculators: Batch Multi-Mon Gem Shortfall Planner + new Optimal Exp Candy Planner subtab (stock-first vs cost-optimal)",
-    "Upgraded Trade Shiny Target Finder: removed 300-item cap, added Region / Rarity / Type / Unowned / First-Stage / 30-Min Guaranteed filters, price sorting, live search, and Compare-Two search",
-    "Added on-demand In-Game Team Highlighter ('🔦 Highlight' in picker modal) + 3 opt-in default-OFF Page Enhancements with dual-layer version-proof persistence, config import/export, and synced drawer header theme"
+    "Added Team -> League Elite (6 regions × Elite I–V) multi-core sandbox recommender & win-rate simulator with per-trainer bottleneck diagnosis, deep swap & ban optimization, Lv.100 potential mode, Friend Lend, paired-seed Custom PK, in-game highlight, and Unova N Day/Night toggle",
+    "Added theme-synced 'Share Team Card' across all 7 Team subtabs (with shiny bonus, taste, weaknesses, types, team overview & borrow info), plus 3 new Profile share posters (Luck Report, Full Legendary Tries Wall split into Normal vs Shiny/Mega, and Daily Shiny Raids)",
+    "Unified 'Poke'Catch 全能助手 (AllInOne)' branding across UI and share posters, aligned Candy Factory 1:1 with CandyRun.foes(), synced game v0.6.32 data, fixed highlight locator & drawer header button size, and archived v3.5.0 for rollback"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.5.0",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.zip",
-  "userscript_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.user.js",
-  "userscript_mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.user.js",
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.5.1",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.1/PokeCatch-AllInOne-v3.5.1.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.1/PokeCatch-AllInOne-v3.5.1.zip",
   "history": [
+    {
+      "version": "3.5.0",
+      "released_at": "2026-12-24",
+      "sha256": "e16adb749c8c5e8aa166fe06b7281f746e3d531ed2c20af228e4e7668ba936eb",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.5.0/PokeCatch-AllInOne-v3.5.0.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.5.0",
+      "notes": [
+        "新增桌面端一键覆盖更新与版本回退（Chrome / Edge）",
+        "地下通道 2.0 联机期望 / P20 / 自选配队 PK 与对战塔含挖矿预演",
+        "新增经验糖果最优喂法、批量宝石缺口核算、交易目标多维快筛与游戏内高亮找宠"
+      ]
+    },
     {
       "version": "3.4.1",
       "released_at": "2026-12-24",
