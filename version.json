@@ -1,22 +1,32 @@
 {
-  "version": "3.6.0",
+  "version": "3.6.1",
   "released_at": "2026-12-27",
   "game_version": "0.6.35",
-  "sha256": "38db6f69cb6c65954344dfa1b920980273ab38f834e568febfd9a6f20182c8e8",
+  "sha256": "07118f159d09efff87bf060a09cf90f1cd35eea67fed7a205cf4470ac8f49f32",
   "notes": [
-    "新增一级主菜单「📘 新手专栏」（支持排序与隐藏）：① 🏅 6 地区主线徽章与冠军联盟开荒配队（内置「🚀 一队通全区 6 宠极简开荒」与「🎯 逐徽章单点对策」双视图，严格遵循地区分盒锁、章节可抓池与进化图鉴锁，支持御三家/化石切换，已通关徽章自动隐藏满级盒队）；② 💰 102 张地图刷钱/经验/糖果/花岩怪灵魂/基格尔德细胞效率榜；③ 🧩 隐藏任务、神兽解谜大全与 6 地区解锁依赖路线图（含玛纳霏 20 蛋与 100 蛋必闪双任务），联动存档实时显示「当前/目标·还差多少」进度计数",
-    "交易 Tab 升级为 3 子页签并全面同步 v0.6.342 WORLD_SHINY（卡洛斯 18 天半衰溢价 + 120 分钟必成）：新增「🔁 重复闪光反向查必成」（按进化家族识别重复闪光，默认保护 ≥1 阶与 ⭐ 已收藏宝可梦，防误卖体检 + 进化升值提醒，一键查出所有可 120 分钟必成换回的未闪图鉴）与「💰 身价榜 & 孵蛋硬通货」（闪光/普通双模式联动）",
-    "全面适配游戏 v0.6.35 架构与全机制：修复 v0.6.35 模块封装变更导致沙盒无法启动的问题；地下通道全面扩展支持全部 12 个主题（新增繁茂/工业/冰封/骸骨/巢穴/陨石）并重算 825 形态 12 主题克制矩阵；同步传说 Mega 异色捕获数值(ELITE_ADJ/ELITE_CHROMA)与借宠主人异色图鉴加成(sb)；同步解放胡帕「异次元猛攻」、8 个卡洛斯神兽专属技与 Mega 大嘴娃/恰雷姆加强；修复地下 under.top 迁移与悬浮球「大师球」歧义文案；Mega 排期补齐自然雨/雪与漫游顺延"
+    "新增「📱 一键导出纯 JS 单文件（iOS / Safari / 油猴版 .user.js）」内置打包器：入口位于「⚙ 设置 → 💾 配置备份」，可在浏览器本地读取当前扩展全部源码、数据与战斗沙盒并一键编译为独立 @grant none 单文件脚本（默认原生 Gzip 压缩仅约 930 KB，另附极老版 iOS < 16.4 非压缩兼容开关）",
+    "全面打通纯 JS 单文件运行时：抽屉与战斗沙盒支持 srcdoc + postMessage 隔离通信（兼容 Stay / Userscripts / Tampermonkey / AdGuard 等管理器），内联图标与 Blob Worker 兜底、修正单文件版版本号识别；导出器自动扫描 manifest.json 与 helper.html，后续升级扩展零成本一键出包"
   ],
   "notes_en": [
-    "Added '📘 Guide' main tab: 1-Team Full-Region minimal clear planner & 80-battle per-gym recommender (strict regional catch & evolution locks + starter/fossil pickers), 102-chapter Money/XP/Candy/Souls/Cells farming rankings, and save-tracked Hidden Quests & Legendary Riddles",
-    "Upgraded Trade tab to 3 subtabs for v0.6.342 WORLD_SHINY (120m guaranteed): added '🔁 Dup Shiny Reverse Finder' (evolution-family duplicates with Rank + Favorite ⭐ guard & evo value tips) and '💰 Trade Value & Breeding' (dual Shiny/Normal modes)",
-    "Full v0.6.35 sync: fixed v0.6.35 sandbox boot hook, expanded Underground to all 12 themes (added Lush/Industrial/Frozen/Ossuary/Hideout/Meteor) with 12-theme matchups, synced Legendary Mega Chroma knobs & lent owner shiny bonus (sb), Hyperspace Fury, 8 buffed Kalos signature moves, Mega Mawile/Medicham buffs, under.top fix, orb skip label, and natural rain/snow Mega Raids"
+    "Added built-in one-click Standalone Userscript (.user.js) exporter under Settings -> Backup: locally compiles all extension scripts, data & battle sandbox into a single @grant none .user.js for iOS Safari (Userscripts / Stay / Tampermonkey), using native Gzip (~930 KB) with legacy iOS (<16.4) uncompressed option",
+    "Completed standalone userscript runtime support: srcdoc + postMessage drawer & battle sandbox bootstrapping, inlined icon, Blob Worker fallback, accurate version detection, and automatic script & version discovery for future updates"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.0",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.0/PokeCatch-AllInOne-v3.6.0.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.0/PokeCatch-AllInOne-v3.6.0.zip",
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.1",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.1/PokeCatch-AllInOne-v3.6.1.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.1/PokeCatch-AllInOne-v3.6.1.zip",
   "history": [
+    {
+      "version": "3.6.0",
+      "released_at": "2026-12-27",
+      "sha256": "38db6f69cb6c65954344dfa1b920980273ab38f834e568febfd9a6f20182c8e8",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.0/PokeCatch-AllInOne-v3.6.0.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.0",
+      "notes": [
+        "新增一级主菜单「📘 新手专栏」（一队通全区 / 102 图收益榜 / 隐藏任务实时计数）",
+        "交易 Tab 升级 3 子页签：新增「🔁 重复闪光反向查必成」与「💰 身价榜 & 孵蛋硬通货」",
+        "全面适配游戏 v0.6.35 沙盒封装、地下 12 主题、传说 Mega 异色数值与借宠主人闪图加成"
+      ]
+    },
     {
       "version": "3.5.2",
       "released_at": "2026-12-25",
@@ -63,17 +73,6 @@
         "修复地下全天排班借宠首层团灭与好友 Mega 推荐问题",
         "地下全天排班新增发车顺序必读警示与防跳号标识",
         "老虎机新增隐藏 ×1 倍率开关；口味培养排除地下借宠"
-      ]
-    },
-    {
-      "version": "3.4.0",
-      "released_at": "2026-12-23",
-      "sha256": "7827618a0cf97026a99226fb7ba4966c3172d9a90dd2e8abbd5fb400b683d6f7",
-      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.0/PokeCatch-AllInOne-v3.4.0.zip",
-      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.4.0",
-      "notes": [
-        "新增配队 → 对战塔专页与满级潜力测算",
-        "去哪抓稀有度着色、缺分支闪光筛选与自定义护眼主题"
       ]
     }
   ]
