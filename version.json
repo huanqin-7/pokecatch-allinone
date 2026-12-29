@@ -1,20 +1,37 @@
 {
-  "version": "3.6.1",
-  "released_at": "2026-12-27",
+  "version": "3.6.2",
+  "released_at": "2026-12-28",
   "game_version": "0.6.35",
-  "sha256": "07118f159d09efff87bf060a09cf90f1cd35eea67fed7a205cf4470ac8f49f32",
+  "sha256": "1a80489dfede252cad10309adab1e920dd9085e5781639d0975045db5a7cc58c",
   "notes": [
-    "新增「📱 一键导出纯 JS 单文件（iOS / Safari / 油猴版 .user.js）」内置打包器：入口位于「⚙ 设置 → 💾 配置备份」，可在浏览器本地读取当前扩展全部源码、数据与战斗沙盒并一键编译为独立 @grant none 单文件脚本（默认原生 Gzip 压缩仅约 930 KB，另附极老版 iOS < 16.4 非压缩兼容开关）",
-    "全面打通纯 JS 单文件运行时：抽屉与战斗沙盒支持 srcdoc + postMessage 隔离通信（兼容 Stay / Userscripts / Tampermonkey / AdGuard 等管理器），内联图标与 Blob Worker 兜底、修正单文件版版本号识别；导出器自动扫描 manifest.json 与 helper.html，后续升级扩展零成本一键出包"
+    "页面增强新增「🍬 盒子与队伍显示口味标签」（默认关闭）：在队伍大卡、电脑盒子与活动选人弹窗实时叠加每只宝可梦的口味属性增减（+10%~+20% / -20%），自动避让阶数标与收藏星标",
+    "每日副本新增自选队 PK：🧊 宝可方块首领支持 10 人队秒算精确 PK，🍬 糖果工厂支持 6 人队同种子多趟 PK；修复周六世界 Boss（阿尔宙斯）配队允许多只 Mega、未校验同源形态/双龙互斥及分享战报单宠显示「伤 0」的问题",
+    "对战塔闪光蛋预测升级：修复地下借宠误算进已有闪光的 Bug 并切换至游戏原生 Tower.eggList() 顺序推演；新增动态重算说明、「🎯 控蛋偏移预览」与「📋 当前蛋池剩余列表」",
+    "每日异色团体战全区播报右上角新增「📸 分享播报图」（6 地区 3×2 纯净群聊通知图）；更新横幅/日志/独立更新页新增「📋 复制直链 / 复制加速链」按钮；纯 JS 单文件版（iOS / 油猴）导出加固（修复 Safari 流式解压死锁、内联桥接逻辑与命中域名立即挂载悬浮球）",
+    "修复路闪去哪抓建议在朋友狩猎推荐非当日属性宠的 Bug；修复地下全天排班战报图误印 400F 理论掉落（改为实测到达层数内真实掉落）与右上角数字截断；修复借宠 DOM 抓取覆盖存档已有口味/闪图加成并标出未知口味提醒；地下选人高亮条新增「①→②→③ 顺序点选上阵」提示；养成「宝石升阶规划」新增「全部 / 仅非神兽 / 仅神兽(传·至)」三选一筛选"
   ],
   "notes_en": [
-    "Added built-in one-click Standalone Userscript (.user.js) exporter under Settings -> Backup: locally compiles all extension scripts, data & battle sandbox into a single @grant none .user.js for iOS Safari (Userscripts / Stay / Tampermonkey), using native Gzip (~930 KB) with legacy iOS (<16.4) uncompressed option",
-    "Completed standalone userscript runtime support: srcdoc + postMessage drawer & battle sandbox bootstrapping, inlined icon, Blob Worker fallback, accurate version detection, and automatic script & version discovery for future updates"
+    "Page Enhancements: added opt-in '🍬 Show Taste Badges on Team & PC Box' (+10%~20% / -20%) with smart rank/favorite anti-overlap",
+    "Daily Dungeon Custom PK: added 10-Mon exact PK for Pokéblock Boss & 6-Mon paired-seed PK for Candy Factory; fixed World Boss (Arceus) Mega/single-form/TEAM_APART legality and share card damage label",
+    "Battle Tower Shiny Egg Forecast: fixed borrowed underground mons polluting the pool, aligned with native Tower.eggList(), and added dynamic rule tips, 🎯 Shift Preview & 📋 Live Pool viewer",
+    "Added '📸 Share Poster' for Daily Shiny Raids (clean 6-region 3x2 broadcast image), Copy Direct/Mirror URL buttons in updater, and hardened standalone .user.js export (Safari pipeThrough gzip fix, inlined bridge, immediate orb mount)",
+    "Fixed Wild Shiny Guide recommending off-type Friend Safari species, Underground Full-Day poster showing unreachable 400F drops & KPI truncation, DOM friend scraping overwriting saved taste/sb (plus unknown-taste tag), and added ①→②→③ pick-order reminder in Underground picker highlight bar; added All / Non-Legend / Legend 3-way filter to Gem Rank-Up Planner"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.1",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.1/PokeCatch-AllInOne-v3.6.1.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.1/PokeCatch-AllInOne-v3.6.1.zip",
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.2",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.2/PokeCatch-AllInOne-v3.6.2.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.2/PokeCatch-AllInOne-v3.6.2.zip",
   "history": [
+    {
+      "version": "3.6.1",
+      "released_at": "2026-12-27",
+      "sha256": "07118f159d09efff87bf060a09cf90f1cd35eea67fed7a205cf4470ac8f49f32",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.1/PokeCatch-AllInOne-v3.6.1.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.1",
+      "notes": [
+        "新增设置内「📱 一键导出纯 JS 单文件（iOS / Safari / 油猴版 .user.js）」内置打包器",
+        "打通纯 JS 单文件版 CSP 免疫抽屉与内存直连战斗沙盒"
+      ]
+    },
     {
       "version": "3.6.0",
       "released_at": "2026-12-27",
@@ -61,18 +78,6 @@
         "新增桌面端一键覆盖更新与版本回退（Chrome / Edge）",
         "地下通道 2.0 联机期望 / P20 / 自选配队 PK 与对战塔含挖矿预演",
         "新增经验糖果最优喂法、批量宝石缺口核算、交易目标多维快筛与游戏内高亮找宠"
-      ]
-    },
-    {
-      "version": "3.4.1",
-      "released_at": "2026-12-24",
-      "sha256": "8fb05550e4f45726b10c12195c2c7317713998c2d7e3e924610bf2ab8f6f25c4",
-      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.4.1/PokeCatch-AllInOne-v3.4.1.zip",
-      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.4.1",
-      "notes": [
-        "修复地下全天排班借宠首层团灭与好友 Mega 推荐问题",
-        "地下全天排班新增发车顺序必读警示与防跳号标识",
-        "老虎机新增隐藏 ×1 倍率开关；口味培养排除地下借宠"
       ]
     }
   ]
