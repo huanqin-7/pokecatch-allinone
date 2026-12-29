@@ -1,26 +1,35 @@
 {
-  "version": "3.6.2",
+  "version": "3.6.3",
   "released_at": "2026-12-29",
-  "game_version": "0.6.35",
-  "sha256": "ecded2a6c8de3631e54f87fd622ef5e59afdc054f9918fa72fb8a26f8efe6806",
+  "game_version": "0.6.354",
+  "sha256": "ac8ee8a0400f757e843f8db1980a2dd56e457ac579866b77c56b7b704a6ba943",
   "notes": [
-    "页面增强新增「🍬 盒子与队伍显示口味标签」（默认关闭）：在队伍大卡、电脑盒子与活动选人弹窗实时叠加每只宝可梦的口味属性增减（+10%~+20% / -20%），自动避让阶数标与收藏星标",
-    "每日副本新增自选队 PK：🧊 宝可方块首领支持 10 人队秒算精确 PK，🍬 糖果工厂支持 6 人队同种子多趟 PK；修复周六世界 Boss（阿尔宙斯）配队允许多只 Mega、未校验同源形态/双龙互斥及分享战报单宠显示「伤 0」的问题",
-    "对战塔闪光蛋预测升级：修复地下借宠误算进已有闪光的 Bug 并切换至游戏原生 Tower.eggList() 顺序推演；新增动态重算说明、「🎯 控蛋偏移预览」与「📋 当前蛋池剩余列表」",
-    "每日异色团体战全区播报右上角新增「📸 分享播报图」（6 地区 3×2 纯净群聊通知图）；更新横幅/日志/独立更新页新增「📋 复制直链 / 复制加速链」按钮；纯 JS 单文件版（iOS / 油猴）导出加固（修复 Safari 流式解压死锁、内联桥接逻辑与命中域名立即挂载悬浮球）",
-    "修复路闪去哪抓建议在朋友狩猎推荐非当日属性宠的 Bug；修复地下全天排班战报图误印 400F 理论掉落（改为实测到达层数内真实掉落）与右上角数字截断；修复借宠 DOM 抓取覆盖存档已有口味/闪图加成并标出未知口味提醒；地下选人高亮条新增「①→②→③ 顺序点选上阵」提示；养成「宝石升阶规划」新增「全部 / 仅非神兽 / 仅神兽(传·至)」三选一筛选"
+    "全面同步游戏 v0.6.354 数值与机制：更新 60 只精英神兽与 71 只闪光神兽伤害系数，补齐闪光 Boss 全属性 +15% 面板显示；对战塔闪光蛋升级为 5 档优先级（新增第 1 档历史从未闪图家族池）",
+    "页面增强新增「🌈 口味弹窗旁挂彩虹宝可方块预测小浮窗」（默认关闭）：打开口味弹窗时右侧实时挂出剩余方块数与未来 #1~#15 次抽取预览，支持一键收起与点击给予后自动刷新",
+    "首领战斗沙盒与自选 PK 全面升级：修复已毕业 Boss 模拟触发 eliteReplay 或分盒锁静默踢掉借宠的问题；初筛补齐催眠控场与高抗性磨血候选池；自选 PK 弹窗标题标注挑战档位、借宠芯片显示真实名称、回显实际入场人数与 Boss 实时系数，并新增「未知借宠按满口味/满闪图估算」开关",
+    "纯 JS 单文件版（油猴 / iOS）导出修复：升级 @grant unsafeWindow 绕开游戏站点严格 CSP 拦截 'unsafe-eval' 导致的初始化异常"
   ],
   "notes_en": [
-    "Page Enhancements: added opt-in '🍬 Show Taste Badges on Team & PC Box' (+10%~20% / -20%) with smart rank/favorite anti-overlap",
-    "Daily Dungeon Custom PK: added 10-Mon exact PK for Pokéblock Boss & 6-Mon paired-seed PK for Candy Factory; fixed World Boss (Arceus) Mega/single-form/TEAM_APART legality and share card damage label",
-    "Battle Tower Shiny Egg Forecast: fixed borrowed underground mons polluting the pool, aligned with native Tower.eggList(), and added dynamic rule tips, 🎯 Shift Preview & 📋 Live Pool viewer",
-    "Added '📸 Share Poster' for Daily Shiny Raids (clean 6-region 3x2 broadcast image), Copy Direct/Mirror URL buttons in updater, and hardened standalone .user.js export (Safari pipeThrough gzip fix, inlined bridge, immediate orb mount)",
-    "Fixed Wild Shiny Guide recommending off-type Friend Safari species, Underground Full-Day poster showing unreachable 400F drops & KPI truncation, DOM friend scraping overwriting saved taste/sb (plus unknown-taste tag), and added ①→②→③ pick-order reminder in Underground picker highlight bar; added All / Non-Legend / Legend 3-way filter to Gem Rank-Up Planner"
+    "Full v0.6.354 sync: updated 60 Elite & 71 Shiny Legend boss coefficients + +15% Shiny boss stat mult, and upgraded Battle Tower shiny egg labels to 5 tiers (adding Tier 1 Never-Shiny Dex Families)",
+    "Page Enhancements: added opt-in '🌈 Rainbow Pokéblock Forecast Side Panel' showing live #1-#15 predictions next to the Taste modal with collapse & auto-refresh",
+    "Boss Sandbox & Custom PK: fixed graduated boss eliteReplay & S.link silently dropping borrowed mons, added sleep-control/tank seed teams, added Boss tier label to PK title, real borrowed mon names, active team-size diagnostics & optional max taste/shiny estimation",
+    "Userscript (.user.js) CSP fix: switched to @grant unsafeWindow to bypass host page 'unsafe-eval' CSP restrictions"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.2",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.2/PokeCatch-AllInOne-v3.6.2.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.2/PokeCatch-AllInOne-v3.6.2.zip",
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.3",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.3/PokeCatch-AllInOne-v3.6.3.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.3/PokeCatch-AllInOne-v3.6.3.zip",
   "history": [
+    {
+      "version": "3.6.2",
+      "released_at": "2026-12-28",
+      "sha256": "ecded2a6c8de3631e54f87fd622ef5e59afdc054f9918fa72fb8a26f8efe6806",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.6.2/PokeCatch-AllInOne-v3.6.2.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.6.2",
+      "notes": [
+        "页面增强新增「🍬 盒子与队伍显示口味标签」、养成「宝石升阶规划」三选一筛选与每日团战「📸 分享播报图」",
+        "宝可方块 / 糖果工厂自选队 PK、对战塔原生蛋池与控蛋偏移预览、更新页复制下载链与多项沙盒/显示修复"
+      ]
+    },
     {
       "version": "3.6.1",
       "released_at": "2026-12-27",
