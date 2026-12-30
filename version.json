@@ -1,25 +1,38 @@
 {
-  "version": "3.7.0",
-  "released_at": "2026-12-29",
+  "version": "3.7.1",
+  "released_at": "2026-12-30",
   "game_version": "0.6.354",
-  "sha256": "1a3c110994bc08efbacdc02c79b72047bb76457ca1e249f539b7b886154bd8e0",
-  "size": 1083827,
+  "sha256": "09c786e9eed57781d3d5a1e43b061a24484c1439c99301bd49d7047bbe6d570f",
+  "size": 1129332,
   "notes": [
-    "新增可选热插拔模块「🚫 绿玩免入」(nongreen-tools.js，默认全关保只读，删该文件即彻底移除；跨更新/重装自动记忆勾选状态)",
-    "「🚫 绿玩免入」含 4 项独立开关：快银（×1~×10M 原生高倍速 + 秒过战斗动画与防卡死）、挂机减负（跳杂项动画/自动继续/后台防停帧保活/树果续杯）、快捷管理与业务页一键联动（一键日常自动套用最优阵容/禁技管理/批量售卖/地下填入与清空未发车坑位/配队套用含禁技/老虎机按预测自动转）、名片微调（游戏时间与好友码）",
-    "纯 JS 单文件（.user.js）导出器重构为零 eval 原生直出，修复 iOS / 移动端 CSP 报错与顶部双标题问题，支持勾选导出含绿玩免入版或纯净绿玩版",
-    "交互与布局优化：顶部主页签全尺寸锁定单行滚动（支持滚轮横滚）；持久记忆抽屉自定义拉宽距离、宽窄屏状态与独立弹窗长宽；首领主面板补齐未知借宠满配估算开关与入场人数回显"
+    "性能与 Safari 彻底重构：内容脚本严格限定 Poke'Catch 域名（其他网页零加载不卡顿），绿玩免入全关时零监听器/零定时器纯待机；.user.js 去除 DecompressionStream 与重复元数据头并补充 @inject-into page 与全周期早捕获，悬浮球改为视口安全贴边锚定",
+    "晶洞预测与排班修复：移除至尊池中不存在的「恶」属性并对齐 9 系真实至尊池（优先直连实时池）；修复地下全天排班勾选「排除远古/幽暗」时的主题分配；新增官网首页脚本地址兜底消除偶发 no_game_tab_script 报错",
+    "「🧩 页面增强（默认关闭 · 纯只读）」新增 5 项：地下高亮归来倒计时 + 晶洞顶栏 16 颗序列预览弹窗 + 今日团闪、培育屋/电脑双页胚子快筛、培育屋满级时间(北京时间)与下一颗蛋/异色蛋星光、交换主网格与右侧详情栏「⚠独苗 / 余N / 已有N」防误换角标、宝石属性单字角标 + 碑文破译 + 开塔前培育屋 ≥90 级主力提醒",
+    "「🚫 绿玩免入」升级：地下「📥 全体收回」与按推荐序号串行「🚀 一键发车」；养成三件套（宝石合成升阶、分片异步进度条喂糖、口味逐颗核实喂食）一键执行；「🥚 培育托管」登录即自动收蛋并催满空位、即将出闪蛋自动停手弹大号提示支持一键放行；新增「⚰️ 秽土转生」跨档融合与 6 项平账；修复进化黑屏卡死并新增可选安全跳过进化"
   ],
   "notes_en": [
-    "Added optional hot-pluggable Non-Green module (nongreen-tools.js, all switches OFF by default; delete to remove completely) with cross-reinstall persistence",
-    "4 Non-Green switches: Quicksilver (x1~x10M speed + battle animation skip), AFK Utilities (skip misc FX, background keep-alive, berry auto-refill), Quick Manager & Page Linkage (One-Click Daily with optimal team auto-apply, Move Ban Manager, Batch Seller, Underground Apply/Clear Idle Bays, Team Apply with Bans, Predicted Casino Auto-Spinner), and Card Tweaker",
-    "Rebuilt .user.js self-bundler with zero eval/new Function for mobile CSP compatibility, optional Non-Green bundling, and duplicate mobile header fix",
-    "Single-row scrollable top tab bar at all widths, cross-update persistence for drawer width/wide mode and popup window dimensions, plus Boss panel max-borrowed estimate toggle"
+    "Performance & Safari overhaul: content scripts scoped strictly to Poke'Catch domains (zero lag on other sites), zero-observer/zero-timer standby when Non-Green is OFF, zero-DecompressionStream @inject-into page .user.js bundler, and viewport-safe edge-docked orbs",
+    "Fixed Geode forecast (exact 9-type Supreme pool without dark:4 + live Underground.gemKinds()), fixed Skip Ancient/Dark full-day theme assignment, and added official HTML fallback to eliminate no_game_tab_script",
+    "Added 5 opt-in read-only Page Enhancements: Underground ETA + Geode 16-roll modal + Daily Raid strip, PC & Pension quick filter bar, Pension Max-Level ETA (Beijing time) + Next-Egg & Shiny Egg glow, Trade keep badges across grid & detail drawer, and Gem type badges + Legend riddle decoder + Tower pension warning",
+    "Non-Green upgrades: Underground Collect All & ordered serial Dispatch, One-Click Growth execution (Gem Fuse/Rank-Up, chunked async Exp Candy feeding, verified Taste feeding), Nursery Auto-Hatch/Feed on login with shiny-egg stop & prominent banner, Edo Tensei save merger with 6-ledger audit, and Evolution blackout fix + optional skip"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.7.0",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.7.0/PokeCatch-AllInOne-v3.7.0.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.7.0/PokeCatch-AllInOne-v3.7.0.zip",
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.7.1",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.7.1/PokeCatch-AllInOne-v3.7.1.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.7.1/PokeCatch-AllInOne-v3.7.1.zip",
   "history": [
+    {
+      "version": "3.7.0",
+      "released_at": "2026-12-29",
+      "sha256": "1a3c110994bc08efbacdc02c79b72047bb76457ca1e249f539b7b886154bd8e0",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.7.0/PokeCatch-AllInOne-v3.7.0.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.7.0",
+      "notes": [
+        "新增可选热插拔模块「🚫 绿玩免入」(nongreen-tools.js，默认全关保只读，删该文件即彻底移除；跨更新/重装自动记忆勾选状态)",
+        "「🚫 绿玩免入」含 4 项独立开关：快银（×1~×10M 原生高倍速 + 秒过战斗动画与防卡死）、挂机减负（跳杂项动画/自动继续/后台防停帧保活/树果续杯）、快捷管理与业务页一键联动（一键日常自动套用最优阵容/禁技管理/批量售卖/地下填入与清空未发车坑位/配队套用含禁技/老虎机按预测自动转）、名片微调（游戏时间与好友码）",
+        "纯 JS 单文件（.user.js）导出器重构为零 eval 原生直出，修复 iOS / 移动端 CSP 报错与顶部双标题问题，支持勾选导出含绿玩免入版或纯净绿玩版",
+        "交互与布局优化：顶部主页签全尺寸锁定单行滚动（支持滚轮横滚）；持久记忆抽屉自定义拉宽距离、宽窄屏状态与独立弹窗长宽；首领主面板补齐未知借宠满配估算开关与入场人数回显"
+      ]
+    },
     {
       "version": "3.6.3",
       "released_at": "2026-12-29",
