@@ -1,25 +1,38 @@
 {
-  "version": "3.8.0",
+  "version": "3.8.1",
   "released_at": "2026-12-31",
   "game_version": "0.6.401",
-  "sha256": "2c0a5074ffc5503401f17eb8e15513977fe931251bc06eb5e24163e9b941247d",
-  "size": 1153631,
+  "sha256": "ba5a450598826dfdfc1cf5bc0b69a62cab790bfbf7b642c7bab6c5125aea4cdf",
+  "size": 1242863,
   "notes": [
-    "全面同步游戏 v0.6.40 / v0.6.401 核心数值与机制：重算全图鉴、战力/养成/属性打手榜与 71 场精英/闪光 Boss 系数（同步玛力露丽/掘地兔/恰雷姆/请假王种族值改动、61 条进化与升级新招式、哲尔尼亚斯大地掌控 130 妖精特攻、阿尔宙斯全 18 形态升级 Tier 5 至尊档）",
-    "全新培育屋全链路适配：「养成」新增「🌿 培育辅助指南」（Lv.1~8 积分、50 互动进度与盒子 18 类辅助最优人选匹配）；页面增强适配新版培育屋 DOM 与异色 ×5 + 经验辅助满级时间、孵化器仅对异色/双蛋高亮；蛋闪预测与「🥚 培育托管」接入异色百变怪倍率(×1.03~×1.30)与双蛋连带出闪不停手提前预警（自动预补双份靛莓果）",
-    "阿尔宙斯世界 Boss 2.0 & 周二多选传说超级团战：「配队 → 🌍 周六世界Boss」升级一面护盾 / 二面 3 条属性护盾(×1.5) / 阿尔宙斯精英模式 I~V 三属性切场配队（全模式禁上阿尔宙斯并显示 18 形态 V 阶加成）；「刷新表 → 💎 Mega 排期」升级 4 周多只同开排期，配队下拉框标注 🔥本周 / ⏭下周 并支持同组速切与 250 球跨周保底；普通未捕获神兽同步新增 250 球累计保底进度条",
-    "地下通道、Mega 石预测与细节修复：地下离线掉落表升级为 8 档无树果池（250F 至尊 0.45 / 守卫 0.57），全天排班新增阿尔宙斯 18 形态共用 CD 去重；彻底修复大钢蛇石等地下至尊晶洞 Mega 石预测（严格对齐卡洛斯冠军 Maître Kalos 通关门控与 6 颗向后预测）；宝石单字属性标移至左上角不遮挡数量；新增对战塔 201F+ 闪光提示与档案新外观；修复 iPhone Safari + Userscripts 导出 .user.js 因 @inject-into page 静默跳过不显示悬浮球的问题"
+    "新增「闪光预测 → 🎯 神兽必抓 (`bossN`)」：严格对齐游戏源码先 bossN+1 再掷 4 摇（bosscatch）机制，实时推算 1% 闪光神兽/阿尔宙斯、普通神兽（裸/金蔓）、游走神兽及 8 只传说 Mega（自动计入 250 场跨周保底）与自定义捕获率的必抓场次，打完神兽自动刷新计数",
+    "新增「🧩 页面增强 → 🌿 进度条草丛直接显示宝可梦精灵」与「路闪草丛物种透视 / 定点蹲闪反查」：① 纯只读在顶部 `#timeline` 草丛节点精准覆盖像素精灵图、异色四角星标与蹲闪目标金圈，悬停展示中文名、可能随机进化形态与稳抓判定；② 逐行对齐游戏源码地区幻兽（sub=1 / 卡洛斯 sub=0）、精确稀有度档位 `ma(n)` 与树果 `STAGE_ODDS` 加权；③ 路闪页新增「🌿 透视草丛」及「🎯 定点蹲闪反查」（支持百变怪/花岩怪/任意野外怪、最高 100 万草高速分片扫描、回车一键出结果）",
+    "新增「🚫 快捷管理 → 🎯 自动蹲闪对齐草丛」（非绿玩专属）：支持页内快捷切换目标与一键载入反查方案，内置 3 档垫草策略、自动扣除前置草数 `wildBefore`、未到时段/天气切联盟泊车、临近目标自动按当前快银倍速提前降回原生 ×3 刹车并加密至 180ms 防过冲、自动暂存并恢复绿色循环按钮、启动自动退出神兽区且途中手动进神兽/活动自动礼让挂起、到点自动暂停并提供顶部/底部/面板一键「▶ 继续冒险」、刷新后自动还原目标/候选闪点/生效条件，且输入法组词期间局部更新不打断输入",
+    "页面增强、交易防误换与全链路修复：① 交易防误换升级为三级判定（同种重复 `余N` / 同进化家族可孵蛋 `族N` / 仅 1 只或不可孵蛋 `⚠独苗`），并彻底优化交换页卡顿（存档解析缓存 + SaveWire 压缩解包 + 屏蔽插件自激重扫 + 去回流）；② 宝可梦详情卡家族灰格新增 `★曾闪 / ✓曾有` 角标；③ 电脑胚子快筛 Mega 前缀修正为与游戏一致的 `超级 / 原始`；④ 悬浮球改为无框高清透明 PNG 质感；⑤ 修复「优先借宠」在 Boss/联盟沙盒仅入场 5/6 人、地下通道「偏好：神奇糖果/冲层」弹回旧选项并补全真冲层不省主力逻辑、培育屋辅助位过滤加固及分享图页脚动态版本号"
   ],
   "notes_en": [
-    "Full v0.6.40 / v0.6.401 data & combat sync: regenerated Pokédex, Rankings, and all 71 Elite/Chroma Boss multipliers (Azumarill/Diggersby/Medicham/Slaking stat updates, 61 new evo/level-up moves, Geomancy 130 Fairy SpA, Arceus upgraded to Tier 5 Supreme)",
-    "Revamped Pension adaptation: added Growth -> Pension Supports Matcher (Lv.1-8, 50 interactions & box matcher), updated Page Enhancements to new .pen-guest / #pen-eggs DOM (5x shiny XP + support XP multipliers, shiny/twin-only egg badges), and upgraded Egg Shiny forecast & Nursery Automation with shiny Ditto (1.03x-1.30x) & non-blocking twin-egg shiny pre-alerts with double Belue pre-fill",
-    "Arceus World Boss 2.0 & Tuesday Multi-Choice Mega Raids: added Shield 1, Shield 2 (1.5x type bonus), and Arceus Elite I-V (3-type rotation, 6 main + 6 bench, Arceus banned); upgraded Mega Schedule to 4-week multi-boss groups with This/Next Week tags, sibling quick-switch, and 250-ball cross-week pity; added 250-ball LEGEND_PITY tracker for uncaught normal Legendaries",
-    "Underground, Mega Stone & UI polish: synced 8-band no-berry Underground loot (250F Supreme buff) and Arceus shared daily cooldown; fixed Steelixite/Aerodactylite/Sablenite Supreme Geode forecast with exact Maître Kalos gate & 6-stone lookahead; moved Gem type badges to top-left; added Tower 201F+ shiny notice & new cosmetics; fixed iOS Safari Userscripts silent skip caused by @inject-into page"
+    "Added Shinies -> Boss Catch (`bossN`) Forecast: mirrors exact game `bossN + 1` 4-shake (`bosscatch`) sequence for 1% Chroma/Arceus, normal & roaming Legendaries, all 8 Legend Mega Raids with live 250-try cross-week pity, and custom catch rates with live auto-refresh",
+    "Added Timeline Grass Sprites Overlay & Wild Species Inspect / Targeted Shiny Snipe Finder: read-only pixel sprites, shiny sparkle stars, target gold rings, and evolution hints on `#timeline`; synced exact regional mythical roll offset (`sub=1` in Kanto-Unova, `sub=0` in Kalos), exact `ma(n)` rarity tiers, and `STAGE_ODDS` berry weighting; supports up to 1,000,000 grass fast chunked scan for Ditto/Spiritomb/any wild species",
+    "Added Non-Green Auto Wild Snipe Runner: in-tab target switcher, 3 padding strategies, automatic `wildBefore` alignment, League parking for time/weather windows, dynamic Quicksilver auto-deceleration to native 3x near target with 180ms polling, automatic green-loop backup/restore, auto-exit Legend Zones on start with automatic mid-run yield, one-click Resume Adventure controls on pause, persistent UI/candidates/conditions across reloads, and IME-safe live DOM patching",
+    "Major UX & bug fixes: upgraded Trade Guard to family-aware 3-tier tags (`余N` / `族N` / `⚠独苗`) with major trade-screen performance overhaul (cached save + SaveWire unpack + zero-reflow CSS); added Detail Card `★Ever-Shiny / ✓Ever-Owned` family badges; fixed Mega search prefixes (`超级/原始`); redesigned floating orb to crisp transparent PNG; fixed Boss/League Prefer-Lend 5/6 entry bug, Underground Candy/Floors priority bounce & full-push logic, Pension support parent filter, and dynamic share-card footer version"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.8.0",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.8.0/PokeCatch-AllInOne-v3.8.0.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.8.0/PokeCatch-AllInOne-v3.8.0.zip",
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.8.1",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.8.1/PokeCatch-AllInOne-v3.8.1.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.8.1/PokeCatch-AllInOne-v3.8.1.zip",
   "history": [
+    {
+      "version": "3.8.0",
+      "released_at": "2026-12-31",
+      "sha256": "2c0a5074ffc5503401f17eb8e15513977fe931251bc06eb5e24163e9b941247d",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.8.0/PokeCatch-AllInOne-v3.8.0.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.8.0",
+      "notes": [
+        "全面同步游戏 v0.6.40 / v0.6.401 核心数值与机制：重算全图鉴、战力/养成/属性打手榜与 71 场精英/闪光 Boss 系数（同步玛力露丽/掘地兔/恰雷姆/请假王种族值改动、61 条进化与升级新招式、哲尔尼亚斯大地掌控 130 妖精特攻、阿尔宙斯全 18 形态升级 Tier 5 至尊档）",
+        "全新培育屋全链路适配：「养成」新增「🌿 培育辅助指南」（Lv.1~8 积分、50 互动进度与盒子 18 类辅助最优人选匹配）；页面增强适配新版培育屋 DOM 与异色 ×5 + 经验辅助满级时间、孵化器仅对异色/双蛋高亮；蛋闪预测与「🥚 培育托管」接入异色百变怪倍率(×1.03~×1.30)与双蛋连带出闪不停手提前预警（自动预补双份靛莓果）",
+        "阿尔宙斯世界 Boss 2.0 & 周二多选传说超级团战：「配队 → 🌍 周六世界Boss」升级一面护盾 / 二面 3 条属性护盾(×1.5) / 阿尔宙斯精英模式 I~V 三属性切场配队（全模式禁上阿尔宙斯并显示 18 形态 V 阶加成）；「刷新表 → 💎 Mega 排期」升级 4 周多只同开排期，配队下拉框标注 🔥本周 / ⏭下周 并支持同组速切与 250 球跨周保底；普通未捕获神兽同步新增 250 球累计保底进度条",
+        "地下通道、Mega 石预测与细节修复：地下离线掉落表升级为 8 档无树果池（250F 至尊 0.45 / 守卫 0.57），全天排班新增阿尔宙斯 18 形态共用 CD 去重；彻底修复大钢蛇石等地下至尊晶洞 Mega 石预测（严格对齐卡洛斯冠军 Maître Kalos 通关门控与 6 颗向后预测）；宝石单字属性标移至左上角不遮挡数量；新增对战塔 201F+ 闪光提示与档案新外观；修复 iPhone Safari + Userscripts 导出 .user.js 因 @inject-into page 静默跳过不显示悬浮球的问题"
+      ]
+    },
     {
       "version": "3.7.1",
       "released_at": "2026-12-30",
