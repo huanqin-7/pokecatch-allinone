@@ -1,25 +1,38 @@
 {
-  "version": "3.7.1",
-  "released_at": "2026-12-30",
-  "game_version": "0.6.354",
-  "sha256": "09c786e9eed57781d3d5a1e43b061a24484c1439c99301bd49d7047bbe6d570f",
-  "size": 1129332,
+  "version": "3.8.0",
+  "released_at": "2026-12-31",
+  "game_version": "0.6.401",
+  "sha256": "2c0a5074ffc5503401f17eb8e15513977fe931251bc06eb5e24163e9b941247d",
+  "size": 1153631,
   "notes": [
-    "性能与 Safari 彻底重构：内容脚本严格限定 Poke'Catch 域名（其他网页零加载不卡顿），绿玩免入全关时零监听器/零定时器纯待机；.user.js 去除 DecompressionStream 与重复元数据头并补充 @inject-into page 与全周期早捕获，悬浮球改为视口安全贴边锚定",
-    "晶洞预测与排班修复：移除至尊池中不存在的「恶」属性并对齐 9 系真实至尊池（优先直连实时池）；修复地下全天排班勾选「排除远古/幽暗」时的主题分配；新增官网首页脚本地址兜底消除偶发 no_game_tab_script 报错",
-    "「🧩 页面增强（默认关闭 · 纯只读）」新增 5 项：地下高亮归来倒计时 + 晶洞顶栏 16 颗序列预览弹窗 + 今日团闪、培育屋/电脑双页胚子快筛、培育屋满级时间(北京时间)与下一颗蛋/异色蛋星光、交换主网格与右侧详情栏「⚠独苗 / 余N / 已有N」防误换角标、宝石属性单字角标 + 碑文破译 + 开塔前培育屋 ≥90 级主力提醒",
-    "「🚫 绿玩免入」升级：地下「📥 全体收回」与按推荐序号串行「🚀 一键发车」；养成三件套（宝石合成升阶、分片异步进度条喂糖、口味逐颗核实喂食）一键执行；「🥚 培育托管」登录即自动收蛋并催满空位、即将出闪蛋自动停手弹大号提示支持一键放行；新增「⚰️ 秽土转生」跨档融合与 6 项平账；修复进化黑屏卡死并新增可选安全跳过进化"
+    "全面同步游戏 v0.6.40 / v0.6.401 核心数值与机制：重算全图鉴、战力/养成/属性打手榜与 71 场精英/闪光 Boss 系数（同步玛力露丽/掘地兔/恰雷姆/请假王种族值改动、61 条进化与升级新招式、哲尔尼亚斯大地掌控 130 妖精特攻、阿尔宙斯全 18 形态升级 Tier 5 至尊档）",
+    "全新培育屋全链路适配：「养成」新增「🌿 培育辅助指南」（Lv.1~8 积分、50 互动进度与盒子 18 类辅助最优人选匹配）；页面增强适配新版培育屋 DOM 与异色 ×5 + 经验辅助满级时间、孵化器仅对异色/双蛋高亮；蛋闪预测与「🥚 培育托管」接入异色百变怪倍率(×1.03~×1.30)与双蛋连带出闪不停手提前预警（自动预补双份靛莓果）",
+    "阿尔宙斯世界 Boss 2.0 & 周二多选传说超级团战：「配队 → 🌍 周六世界Boss」升级一面护盾 / 二面 3 条属性护盾(×1.5) / 阿尔宙斯精英模式 I~V 三属性切场配队（全模式禁上阿尔宙斯并显示 18 形态 V 阶加成）；「刷新表 → 💎 Mega 排期」升级 4 周多只同开排期，配队下拉框标注 🔥本周 / ⏭下周 并支持同组速切与 250 球跨周保底；普通未捕获神兽同步新增 250 球累计保底进度条",
+    "地下通道、Mega 石预测与细节修复：地下离线掉落表升级为 8 档无树果池（250F 至尊 0.45 / 守卫 0.57），全天排班新增阿尔宙斯 18 形态共用 CD 去重；彻底修复大钢蛇石等地下至尊晶洞 Mega 石预测（严格对齐卡洛斯冠军 Maître Kalos 通关门控与 6 颗向后预测）；宝石单字属性标移至左上角不遮挡数量；新增对战塔 201F+ 闪光提示与档案新外观；修复 iPhone Safari + Userscripts 导出 .user.js 因 @inject-into page 静默跳过不显示悬浮球的问题"
   ],
   "notes_en": [
-    "Performance & Safari overhaul: content scripts scoped strictly to Poke'Catch domains (zero lag on other sites), zero-observer/zero-timer standby when Non-Green is OFF, zero-DecompressionStream @inject-into page .user.js bundler, and viewport-safe edge-docked orbs",
-    "Fixed Geode forecast (exact 9-type Supreme pool without dark:4 + live Underground.gemKinds()), fixed Skip Ancient/Dark full-day theme assignment, and added official HTML fallback to eliminate no_game_tab_script",
-    "Added 5 opt-in read-only Page Enhancements: Underground ETA + Geode 16-roll modal + Daily Raid strip, PC & Pension quick filter bar, Pension Max-Level ETA (Beijing time) + Next-Egg & Shiny Egg glow, Trade keep badges across grid & detail drawer, and Gem type badges + Legend riddle decoder + Tower pension warning",
-    "Non-Green upgrades: Underground Collect All & ordered serial Dispatch, One-Click Growth execution (Gem Fuse/Rank-Up, chunked async Exp Candy feeding, verified Taste feeding), Nursery Auto-Hatch/Feed on login with shiny-egg stop & prominent banner, Edo Tensei save merger with 6-ledger audit, and Evolution blackout fix + optional skip"
+    "Full v0.6.40 / v0.6.401 data & combat sync: regenerated Pokédex, Rankings, and all 71 Elite/Chroma Boss multipliers (Azumarill/Diggersby/Medicham/Slaking stat updates, 61 new evo/level-up moves, Geomancy 130 Fairy SpA, Arceus upgraded to Tier 5 Supreme)",
+    "Revamped Pension adaptation: added Growth -> Pension Supports Matcher (Lv.1-8, 50 interactions & box matcher), updated Page Enhancements to new .pen-guest / #pen-eggs DOM (5x shiny XP + support XP multipliers, shiny/twin-only egg badges), and upgraded Egg Shiny forecast & Nursery Automation with shiny Ditto (1.03x-1.30x) & non-blocking twin-egg shiny pre-alerts with double Belue pre-fill",
+    "Arceus World Boss 2.0 & Tuesday Multi-Choice Mega Raids: added Shield 1, Shield 2 (1.5x type bonus), and Arceus Elite I-V (3-type rotation, 6 main + 6 bench, Arceus banned); upgraded Mega Schedule to 4-week multi-boss groups with This/Next Week tags, sibling quick-switch, and 250-ball cross-week pity; added 250-ball LEGEND_PITY tracker for uncaught normal Legendaries",
+    "Underground, Mega Stone & UI polish: synced 8-band no-berry Underground loot (250F Supreme buff) and Arceus shared daily cooldown; fixed Steelixite/Aerodactylite/Sablenite Supreme Geode forecast with exact Maître Kalos gate & 6-stone lookahead; moved Gem type badges to top-left; added Tower 201F+ shiny notice & new cosmetics; fixed iOS Safari Userscripts silent skip caused by @inject-into page"
   ],
-  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.7.1",
-  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.7.1/PokeCatch-AllInOne-v3.7.1.zip",
-  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.7.1/PokeCatch-AllInOne-v3.7.1.zip",
+  "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.8.0",
+  "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.8.0/PokeCatch-AllInOne-v3.8.0.zip",
+  "mirror_url": "https://gh-proxy.com/https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.8.0/PokeCatch-AllInOne-v3.8.0.zip",
   "history": [
+    {
+      "version": "3.7.1",
+      "released_at": "2026-12-30",
+      "sha256": "09c786e9eed57781d3d5a1e43b061a24484c1439c99301bd49d7047bbe6d570f",
+      "download_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/download/v3.7.1/PokeCatch-AllInOne-v3.7.1.zip",
+      "release_url": "https://github.com/huanqin-7/pokecatch-allinone/releases/tag/v3.7.1",
+      "notes": [
+        "性能与 Safari 彻底重构：内容脚本严格限定 Poke'Catch 域名（其他网页零加载不卡顿），绿玩免入全关时零监听器/零定时器纯待机；.user.js 去除 DecompressionStream 与重复元数据头并补充 @inject-into page 与全周期早捕获，悬浮球改为视口安全贴边锚定",
+        "晶洞预测与排班修复：移除至尊池中不存在的「恶」属性并对齐 9 系真实至尊池（优先直连实时池）；修复地下全天排班勾选「排除远古/幽暗」时的主题分配；新增官网首页脚本地址兜底消除偶发 no_game_tab_script 报错",
+        "「🧩 页面增强（默认关闭 · 纯只读）」新增 5 项：地下高亮归来倒计时 + 晶洞顶栏 16 颗序列预览弹窗 + 今日团闪、培育屋/电脑双页胚子快筛、培育屋满级时间(北京时间)与下一颗蛋/异色蛋星光、交换主网格与右侧详情栏「⚠独苗 / 余N / 已有N」防误换角标、宝石属性单字角标 + 碑文破译 + 开塔前培育屋 ≥90 级主力提醒",
+        "「🚫 绿玩免入」升级：地下「📥 全体收回」与按推荐序号串行「🚀 一键发车」；养成三件套（宝石合成升阶、分片异步进度条喂糖、口味逐颗核实喂食）一键执行；「🥚 培育托管」登录即自动收蛋并催满空位、即将出闪蛋自动停手弹大号提示支持一键放行；新增「⚰️ 秽土转生」跨档融合与 6 项平账；修复进化黑屏卡死并新增可选安全跳过进化"
+      ]
+    },
     {
       "version": "3.7.0",
       "released_at": "2026-12-29",
